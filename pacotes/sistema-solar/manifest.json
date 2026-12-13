@@ -1,0 +1,169 @@
+{
+  "id": "sistema-solar",
+  "versao": 1,
+  "titulo": "Sistema Solar",
+  "descricao": "O Sol, os planetas, a Lua, Plutão e as naves que exploram o espaço.",
+  "cor": "#17323F",
+  "icone": "🪐",
+  "notas_peso": "Base (conjuntos A e B, só texturas): cerca de 0,6 MB. Conjunto C (naves): mais cerca de 1,5 MB, carregado só quando é aberto.",
+  "conjuntos": [
+    {
+      "id": "A",
+      "titulo": "O Sol e os planetas rochosos",
+      "faces": ["sol", "mercurio", "venus", "terra", "lua", "marte"]
+    },
+    {
+      "id": "B",
+      "titulo": "Os gigantes e mais além",
+      "faces": ["jupiter", "saturno", "urano", "neptuno", "plutao", "terra"]
+    },
+    {
+      "id": "C",
+      "titulo": "Exploradores do espaço",
+      "faces": ["iss", "hubble", "voyager", "modulo-lunar", "perseverance", "terra"]
+    }
+  ],
+  "itens": {
+    "sol": {
+      "nome": "Sol",
+      "tipo": "esfera", "textura": "tex/sol.jpg", "brilho": true,
+      "categoria": "Estrela",
+      "tamanho_terra": 109,
+      "legenda": "O Sol é uma estrela. Dá luz e calor a todos os planetas.",
+      "sabias": "Dentro do Sol cabiam cerca de um milhão e trezentas mil Terras!",
+      "quiz": { "p": "O que é o Sol?", "o": ["Uma estrela", "Um planeta", "Uma lua"], "c": 0 }
+    },
+    "mercurio": {
+      "nome": "Mercúrio",
+      "tipo": "esfera", "textura": "tex/mercurio.jpg",
+      "categoria": "Planeta rochoso", "ordem": 1,
+      "tamanho_terra": 0.38,
+      "legenda": "Mercúrio é o planeta mais pequeno e o mais perto do Sol.",
+      "sabias": "Um ano em Mercúrio dura só 88 dias: é o planeta mais rápido a dar a volta ao Sol.",
+      "quiz": { "p": "Qual é o planeta mais perto do Sol?", "o": ["Marte", "Mercúrio", "Neptuno"], "c": 1 }
+    },
+    "venus": {
+      "nome": "Vénus",
+      "tipo": "esfera", "textura": "tex/venus.jpg",
+      "categoria": "Planeta rochoso", "ordem": 2,
+      "tamanho_terra": 0.95,
+      "legenda": "Vénus é o planeta mais quente. As nuvens grossas prendem o calor, como um cobertor.",
+      "sabias": "Em Vénus, um dia é mais comprido do que um ano!",
+      "quiz": { "p": "Qual é o planeta mais quente do Sistema Solar?", "o": ["Vénus", "Mercúrio", "Júpiter"], "c": 0 }
+    },
+    "terra": {
+      "nome": "Terra",
+      "tipo": "esfera", "textura": "tex/terra.jpg",
+      "categoria": "Planeta rochoso", "ordem": 3,
+      "tamanho_terra": 1,
+      "legenda": "A Terra é a nossa casa. É o único planeta onde sabemos que há vida.",
+      "sabias": "Cerca de 70% da superfície da Terra está coberta de água. Visto do espaço, é um planeta azul!",
+      "quiz": { "p": "Em que planeta vivemos?", "o": ["Marte", "Vénus", "Terra"], "c": 2 }
+    },
+    "lua": {
+      "nome": "Lua",
+      "tipo": "esfera", "textura": "tex/lua.jpg",
+      "categoria": "Satélite natural da Terra",
+      "tamanho_terra": 0.27,
+      "legenda": "A Lua anda à volta da Terra. Demora cerca de um mês a dar uma volta.",
+      "sabias": "Na Lua não há vento. As pegadas dos astronautas que lá estiveram em 1969 ainda lá estão!",
+      "quiz": { "p": "À volta de que planeta anda a Lua?", "o": ["Terra", "Sol", "Saturno"], "c": 0 }
+    },
+    "marte": {
+      "nome": "Marte",
+      "tipo": "esfera", "textura": "tex/marte.jpg",
+      "categoria": "Planeta rochoso", "ordem": 4,
+      "tamanho_terra": 0.53,
+      "legenda": "Marte é o planeta vermelho. A cor vem da ferrugem que há nas rochas e no pó.",
+      "sabias": "Em Marte está o maior vulcão do Sistema Solar: o Monte Olimpo, quase três vezes mais alto do que o Evereste.",
+      "quiz": { "p": "Porque é que Marte é vermelho?", "o": ["Tem muito fogo", "Tem ferrugem nas rochas", "Está pintado"], "c": 1 }
+    },
+    "jupiter": {
+      "nome": "Júpiter",
+      "tipo": "esfera", "textura": "tex/jupiter.jpg",
+      "categoria": "Planeta gigante gasoso", "ordem": 5,
+      "tamanho_terra": 11.2,
+      "legenda": "Júpiter é o maior planeta do Sistema Solar. É feito sobretudo de gás.",
+      "sabias": "A Grande Mancha Vermelha de Júpiter é uma tempestade maior do que a Terra inteira!",
+      "quiz": { "p": "Qual é o maior planeta do Sistema Solar?", "o": ["Terra", "Saturno", "Júpiter"], "c": 2 }
+    },
+    "saturno": {
+      "nome": "Saturno",
+      "tipo": "esfera", "textura": "tex/saturno.jpg", "aneis": "tex/saturno-aneis.png",
+      "categoria": "Planeta gigante gasoso", "ordem": 6,
+      "tamanho_terra": 9.4,
+      "legenda": "Saturno tem anéis enormes, feitos de pedaços de gelo e de rocha.",
+      "sabias": "Saturno é tão leve para o seu tamanho que flutuaria numa banheira gigante cheia de água!",
+      "quiz": { "p": "De que são feitos os anéis de Saturno?", "o": ["Gelo e rocha", "Fogo", "Algodão"], "c": 0 }
+    },
+    "urano": {
+      "nome": "Úrano",
+      "tipo": "esfera", "textura": "tex/urano.jpg", "inclinacao": 98,
+      "categoria": "Planeta gigante gelado", "ordem": 7,
+      "tamanho_terra": 4.0,
+      "legenda": "Úrano é um gigante gelado de cor azul-esverdeada.",
+      "sabias": "Úrano roda deitado de lado, como uma bola a rebolar!",
+      "quiz": { "p": "Qual é o planeta que roda deitado de lado?", "o": ["Úrano", "Marte", "Mercúrio"], "c": 0 }
+    },
+    "neptuno": {
+      "nome": "Neptuno",
+      "tipo": "esfera", "textura": "tex/neptuno.jpg",
+      "categoria": "Planeta gigante gelado", "ordem": 8,
+      "tamanho_terra": 3.9,
+      "legenda": "Neptuno é o planeta mais longe do Sol. É azul e muito frio.",
+      "sabias": "Em Neptuno há os ventos mais fortes do Sistema Solar, muito mais rápidos do que um avião.",
+      "quiz": { "p": "Qual é o planeta mais longe do Sol?", "o": ["Júpiter", "Neptuno", "Terra"], "c": 1 }
+    },
+    "plutao": {
+      "nome": "Plutão",
+      "tipo": "esfera", "textura": "tex/plutao.jpg",
+      "categoria": "Planeta anão",
+      "tamanho_terra": 0.19,
+      "legenda": "Plutão já foi considerado um planeta. Desde 2006 é um planeta anão.",
+      "sabias": "Em Plutão há uma grande zona de gelo com a forma de um coração!",
+      "quiz": { "p": "Desde 2006, Plutão é um…", "o": ["Planeta anão", "Sol", "Cometa"], "c": 0 }
+    },
+    "iss": {
+      "nome": "Estação Espacial Internacional",
+      "tipo": "modelo", "modelo": "modelos/iss.glb", "escala": 1.0,
+      "categoria": "Laboratório no espaço",
+      "legenda": "Na Estação Espacial vivem e trabalham astronautas de vários países.",
+      "sabias": "A Estação Espacial dá uma volta à Terra em cerca de hora e meia. Os astronautas veem 16 nasceres do Sol por dia!",
+      "quiz": { "p": "Quem vive na Estação Espacial Internacional?", "o": ["Extraterrestres", "Astronautas", "Ninguém"], "c": 1 }
+    },
+    "hubble": {
+      "nome": "Telescópio Espacial Hubble",
+      "tipo": "modelo", "modelo": "modelos/hubble.glb", "escala": 1.0,
+      "categoria": "Telescópio",
+      "legenda": "O Hubble é um telescópio que anda à volta da Terra e fotografa o Universo.",
+      "sabias": "O Hubble foi lançado em 1990 e já tirou mais de um milhão de fotografias do espaço.",
+      "quiz": { "p": "Para que serve o telescópio Hubble?", "o": ["Fotografar o Universo", "Levar pessoas à Lua", "Fazer chover"], "c": 0 }
+    },
+    "voyager": {
+      "nome": "Sonda Voyager",
+      "tipo": "modelo", "modelo": "modelos/voyager.glb", "escala": 1.0,
+      "categoria": "Sonda espacial",
+      "legenda": "As sondas Voyager partiram em 1977 e visitaram os planetas gigantes.",
+      "sabias": "A Voyager 1 é o objeto feito pelo ser humano que está mais longe da Terra. Leva um disco dourado com sons e músicas do nosso planeta.",
+      "quiz": { "p": "O que leva a sonda Voyager?", "o": ["Um disco dourado com sons da Terra", "Um astronauta", "Um cão"], "c": 0 }
+    },
+    "modulo-lunar": {
+      "nome": "Módulo Lunar da Apollo",
+      "tipo": "modelo", "modelo": "modelos/modulo-lunar.glb", "escala": 1.0, "pesado": true,
+      "categoria": "Nave espacial",
+      "legenda": "Foi nesta nave que os primeiros astronautas pousaram na Lua, em 1969.",
+      "sabias": "O módulo lunar pousou na Lua a 20 de julho de 1969 e Neil Armstrong foi o primeiro ser humano a pisar a Lua.",
+      "quiz": { "p": "Em que ano chegaram os primeiros astronautas à Lua?", "o": ["1969", "2020", "1800"], "c": 0 }
+    },
+    "perseverance": {
+      "nome": "Robô Perseverance",
+      "tipo": "modelo", "modelo": "modelos/perseverance.glb", "escala": 1.0, "pesado": true,
+      "categoria": "Robô explorador",
+      "legenda": "O Perseverance é um robô que explora Marte desde 2021.",
+      "sabias": "O Perseverance procura sinais de vida antiga em Marte e levou consigo um pequeno helicóptero, o Ingenuity.",
+      "quiz": { "p": "Em que planeta anda o robô Perseverance?", "o": ["Vénus", "Marte", "Terra"], "c": 1 },
+      "robotica": "Tal como o mBot2, o Perseverance tem sensores, motores e câmaras e segue instruções programadas por pessoas."
+    }
+  },
+  "creditos": "Ver CREDITOS.md"
+}

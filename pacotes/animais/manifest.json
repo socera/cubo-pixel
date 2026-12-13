@@ -1,0 +1,623 @@
+{
+ "id": "animais",
+ "versao": 1,
+ "titulo": "Animais",
+ "descricao": "Conhece os animais e descobre como se classificam: revestimento, alimentação, locomoção e reprodução.",
+ "cor": "#e8792b",
+ "icone": "🐾",
+ "conjuntos": [
+  {
+   "id": "A",
+   "titulo": "Mamíferos",
+   "faces": [
+    "vaca",
+    "gato",
+    "coelho",
+    "leao",
+    "golfinho",
+    "morcego"
+   ]
+  },
+  {
+   "id": "B",
+   "titulo": "Aves, peixes, répteis e anfíbios",
+   "faces": [
+    "galinha",
+    "pinguim",
+    "peixe",
+    "tartaruga",
+    "ra",
+    "cobra"
+   ]
+  },
+  {
+   "id": "C",
+   "titulo": "Animais sem esqueleto interno",
+   "faces": [
+    "abelha",
+    "borboleta",
+    "joaninha",
+    "caracol",
+    "aranha",
+    "polvo"
+   ]
+  }
+ ],
+ "jogos": [
+  {
+   "id": "quem-sou",
+   "titulo": "Quem sou eu?",
+   "instrucao": "Lê as pistas da ficha e roda o cubo até encontrares o animal certo."
+  },
+  {
+   "id": "agrupar",
+   "titulo": "Que tipo de animal é?",
+   "instrucao": "Aparece um animal: diz se é mamífero, ave, peixe, réptil, anfíbio ou invertebrado."
+  }
+ ],
+ "itens": {
+  "vaca": {
+   "nome": "Vaca",
+   "tipo": "modelo",
+   "modelo": "modelos/vaca.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívora",
+    "locomocao": "anda",
+    "reproducao": "vivípara",
+    "habitat": "quinta"
+   },
+   "legenda": "A vaca é um mamífero: os bezerros nascem da barriga da mãe e mamam leite.",
+   "sabias": "A vaca rumina: engole a erva, depois volta a mastigá-la com calma. O estômago dela tem quatro partes!",
+   "quiz": {
+    "p": "O que come a vaca?",
+    "o": [
+     "Erva e plantas",
+     "Peixe",
+     "Insetos"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Cow",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/5XSc2Fka3F",
+    "atribuicao": "\"Cow\" by Quaternius, https://poly.pizza/m/5XSc2Fka3F. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "48c5f4af-07d6-4493-a261-0919967afe85.glb"
+   }
+  },
+  "gato": {
+   "nome": "Gato",
+   "tipo": "modelo",
+   "modelo": "modelos/gato.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda e salta",
+    "reproducao": "vivíparo",
+    "habitat": "casa"
+   },
+   "legenda": "O gato é um mamífero carnívoro. Tem bigodes que o ajudam a orientar-se no escuro.",
+   "sabias": "O gato consegue cair de pé porque roda o corpo no ar muito depressa.",
+   "quiz": {
+    "p": "Como nascem os gatinhos?",
+    "o": [
+     "De ovos",
+     "Da barriga da mãe",
+     "De sementes"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Cat",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/6dM1J6f6pm9",
+    "atribuicao": "\"Cat\" by Poly by Google, https://poly.pizza/m/6dM1J6f6pm9. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "5d32eb38-9546-4ce4-aa77-bcef9328ee61.glb"
+   }
+  },
+  "coelho": {
+   "nome": "Coelho",
+   "tipo": "modelo",
+   "modelo": "modelos/coelho.glb",
+   "pendente": true,
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívoro",
+    "locomocao": "salta",
+    "reproducao": "vivíparo",
+    "habitat": "campo e tocas"
+   },
+   "legenda": "O coelho vive em tocas debaixo da terra e desloca-se aos saltos.",
+   "sabias": "Os dentes da frente do coelho nunca param de crescer. Por isso ele está sempre a roer!",
+   "quiz": {
+    "p": "Como se desloca o coelho?",
+    "o": [
+     "Aos saltos",
+     "A nadar",
+     "A voar"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Rabbit",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/dyeBDJxhDwP",
+    "atribuicao": "\"Rabbit\" by Poly by Google, https://poly.pizza/m/dyeBDJxhDwP. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "321c031a-ff6e-4cdb-9497-f386e41ed68f.glb"
+   }
+  },
+  "leao": {
+   "nome": "Leão",
+   "tipo": "modelo",
+   "modelo": "modelos/leao.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "savana"
+   },
+   "legenda": "O leão vive em grupos na savana africana. Só os machos têm juba.",
+   "sabias": "O rugido do leão pode ouvir-se a vários quilómetros de distância!",
+   "quiz": {
+    "p": "O leão é…",
+    "o": [
+     "Herbívoro",
+     "Carnívoro",
+     "Omnívoro"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Lion",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/daMBBUnd9c9",
+    "atribuicao": "\"Lion\" by Poly by Google, https://poly.pizza/m/daMBBUnd9c9. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "06179493-230c-43e4-b67a-420e7871fbbf.glb"
+   }
+  },
+  "golfinho": {
+   "nome": "Golfinho",
+   "tipo": "modelo",
+   "modelo": "modelos/golfinho.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele nua",
+    "alimentacao": "carnívoro",
+    "locomocao": "nada",
+    "reproducao": "vivíparo",
+    "habitat": "mar"
+   },
+   "legenda": "O golfinho vive no mar, mas não é um peixe: é um mamífero e respira ar.",
+   "sabias": "O golfinho respira por um buraco no alto da cabeça, o espiráculo. Tem de vir à superfície para respirar!",
+   "quiz": {
+    "p": "O golfinho é um peixe?",
+    "o": [
+     "Sim",
+     "Não, é um mamífero",
+     "Não, é uma ave"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Dolphin",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/3LzFgI3GLO",
+    "atribuicao": "\"Dolphin\" by Quaternius, https://poly.pizza/m/3LzFgI3GLO. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "fcea284f-cafc-4be1-a701-2a0fd811ad5c.glb"
+   }
+  },
+  "morcego": {
+   "nome": "Morcego",
+   "tipo": "modelo",
+   "modelo": "modelos/morcego.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro (come insetos)",
+    "locomocao": "voa",
+    "reproducao": "vivíparo",
+    "habitat": "grutas e árvores"
+   },
+   "legenda": "O morcego é o único mamífero que consegue voar a sério.",
+   "sabias": "O morcego «vê» com os ouvidos: emite sons e ouve o eco para encontrar os insetos no escuro.",
+   "quiz": {
+    "p": "Qual é o único mamífero que voa?",
+    "o": [
+     "Morcego",
+     "Galinha",
+     "Abelha"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Bat",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/5_XBqyrOY7x",
+    "atribuicao": "\"Bat\" by Poly by Google, https://poly.pizza/m/5_XBqyrOY7x. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "72d8cae6-ffb2-4e09-87f1-58b970ef9534.glb"
+   }
+  },
+  "galinha": {
+   "nome": "Galinha",
+   "tipo": "modelo",
+   "modelo": "modelos/galinha.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "omnívora",
+    "locomocao": "anda (e voa pouco)",
+    "reproducao": "ovípara",
+    "habitat": "quinta"
+   },
+   "legenda": "A galinha é uma ave: tem penas, bico e põe ovos.",
+   "sabias": "Os pintainhos saem do ovo ao fim de cerca de 21 dias.",
+   "quiz": {
+    "p": "Como nascem os pintainhos?",
+    "o": [
+     "De ovos",
+     "Da barriga da mãe",
+     "De sementes"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "chicken",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/87XZ2kDlAhh",
+    "atribuicao": "\"chicken\" by Maf'j Alvarez, https://poly.pizza/m/87XZ2kDlAhh. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "2f50f073-2306-4834-8231-c9b2a12d099f.glb"
+   }
+  },
+  "pinguim": {
+   "nome": "Pinguim",
+   "tipo": "modelo",
+   "modelo": "modelos/pinguim.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "carnívoro (come peixe)",
+    "locomocao": "nada e anda",
+    "reproducao": "ovíparo",
+    "habitat": "zonas muito frias"
+   },
+   "legenda": "O pinguim é uma ave que não voa, mas é um ótimo nadador.",
+   "sabias": "As asas do pinguim funcionam como barbatanas debaixo de água!",
+   "quiz": {
+    "p": "O pinguim voa?",
+    "o": [
+     "Sim, muito alto",
+     "Não, mas nada muito bem",
+     "Só à noite"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Penguin",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/fBXvsC6pe_V",
+    "atribuicao": "\"Penguin\" by Poly by Google, https://poly.pizza/m/fBXvsC6pe_V. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "f242d6d3-67cd-41b4-ae93-4cfd0acf8b5e.glb"
+   }
+  },
+  "peixe": {
+   "nome": "Peixe",
+   "tipo": "modelo",
+   "modelo": "modelos/peixe.glb",
+   "ficha": {
+    "classe": "Peixe",
+    "revestimento": "escamas",
+    "alimentacao": "depende da espécie",
+    "locomocao": "nada",
+    "reproducao": "ovíparo",
+    "habitat": "água doce e salgada"
+   },
+   "legenda": "Os peixes vivem na água, têm barbatanas e o corpo coberto de escamas.",
+   "sabias": "Os peixes respiram debaixo de água pelas brânquias (guelras).",
+   "quiz": {
+    "p": "Por onde respiram os peixes?",
+    "o": [
+     "Pelos pulmões",
+     "Pelas brânquias",
+     "Pelo nariz"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Fish",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/BEcU9rjiAq",
+    "atribuicao": "\"Fish\" by Quaternius, https://poly.pizza/m/BEcU9rjiAq. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "6805b99c-5fd7-4aab-bf57-3bb645e1108a.glb"
+   }
+  },
+  "tartaruga": {
+   "nome": "Tartaruga",
+   "tipo": "modelo",
+   "modelo": "modelos/tartaruga.glb",
+   "pendente": true,
+   "ficha": {
+    "classe": "Réptil",
+    "revestimento": "carapaça",
+    "alimentacao": "depende da espécie (a tartaruga-de-terra é herbívora)",
+    "locomocao": "anda e nada",
+    "reproducao": "ovípara",
+    "habitat": "terra e mar"
+   },
+   "legenda": "A tartaruga é um réptil que transporta a casa às costas: a carapaça.",
+   "sabias": "As tartarugas-marinhas põem os ovos na areia da praia e as crias correm sozinhas para o mar.",
+   "quiz": {
+    "p": "Como se chama a «casa» da tartaruga?",
+    "o": [
+     "Concha",
+     "Carapaça",
+     "Toca"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Turtle",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/c6n73UnGEP4",
+    "atribuicao": "\"Turtle\" by Poly by Google, https://poly.pizza/m/c6n73UnGEP4. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "9cb91751-8639-4800-abd2-3ac61fe1aea5.glb"
+   }
+  },
+  "ra": {
+   "nome": "Rã",
+   "tipo": "modelo",
+   "modelo": "modelos/ra.glb",
+   "ficha": {
+    "classe": "Anfíbio",
+    "revestimento": "pele nua e húmida",
+    "alimentacao": "carnívora (come insetos)",
+    "locomocao": "salta e nada",
+    "reproducao": "ovípara",
+    "habitat": "charcos e rios"
+   },
+   "legenda": "A rã é um anfíbio: começa a vida na água e depois vive também em terra.",
+   "sabias": "A rã nasce como girino, com cauda e sem patas. Depois vai mudando até ficar rã!",
+   "quiz": {
+    "p": "Como se chama a rã quando é bebé?",
+    "o": [
+     "Girino",
+     "Pintainho",
+     "Lagarta"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Frog",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/07-wJ9bkzul",
+    "atribuicao": "\"Frog\" by jeremy, https://poly.pizza/m/07-wJ9bkzul. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "e5c99b64-ccfe-4781-bbf9-00170e506246.glb"
+   }
+  },
+  "cobra": {
+   "nome": "Cobra",
+   "tipo": "modelo",
+   "modelo": "modelos/cobra.glb",
+   "pendente": true,
+   "ficha": {
+    "classe": "Réptil",
+    "revestimento": "escamas",
+    "alimentacao": "carnívora",
+    "locomocao": "rasteja",
+    "reproducao": "ovípara (a maioria)",
+    "habitat": "campo e florestas"
+   },
+   "legenda": "A cobra é um réptil sem patas que se desloca a rastejar.",
+   "sabias": "A cobra deita fora a pele velha de vez em quando e fica com uma pele nova!",
+   "quiz": {
+    "p": "Como se desloca a cobra?",
+    "o": [
+     "Rasteja",
+     "Voa",
+     "Salta"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Snake",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/2ovwPNrRijL",
+    "atribuicao": "\"Snake\" by Poly by Google, https://poly.pizza/m/2ovwPNrRijL. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "510ac0ee-7b6b-4d0f-b409-5d60f5181cc3.glb"
+   }
+  },
+  "abelha": {
+   "nome": "Abelha",
+   "tipo": "modelo",
+   "modelo": "modelos/abelha.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "herbívora (néctar e pólen)",
+    "locomocao": "voa",
+    "reproducao": "ovípara",
+    "habitat": "colmeias e jardins"
+   },
+   "legenda": "A abelha é um inseto: tem seis patas e o corpo dividido em três partes.",
+   "sabias": "As abelhas levam o pólen de flor em flor e assim ajudam as plantas a dar frutos!",
+   "quiz": {
+    "p": "Quantas patas tem um inseto?",
+    "o": [
+     "Quatro",
+     "Seis",
+     "Oito"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Bee",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/HvfIku26CK",
+    "atribuicao": "\"Bee\" by Quaternius, https://poly.pizza/m/HvfIku26CK. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "1dbebe1f-7ef7-4886-ae25-4395b1dae452.glb"
+   }
+  },
+  "borboleta": {
+   "nome": "Borboleta",
+   "tipo": "modelo",
+   "modelo": "modelos/borboleta.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "herbívora (néctar)",
+    "locomocao": "voa",
+    "reproducao": "ovípara",
+    "habitat": "jardins e campos"
+   },
+   "legenda": "A borboleta é um inseto com asas coloridas que se alimenta do néctar das flores.",
+   "sabias": "Antes de ser borboleta, foi lagarta e crisálida. A esta transformação chama-se metamorfose!",
+   "quiz": {
+    "p": "Antes de ser borboleta, o que foi?",
+    "o": [
+     "Lagarta",
+     "Girino",
+     "Pintainho"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Butterfly",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/2ZwYwkTVnfG",
+    "atribuicao": "\"Butterfly\" by Poly by Google, https://poly.pizza/m/2ZwYwkTVnfG. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "0e5ff9e3-34e9-49be-81dd-5755aaab0b42.glb"
+   }
+  },
+  "joaninha": {
+   "nome": "Joaninha",
+   "tipo": "modelo",
+   "modelo": "modelos/joaninha.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "carnívora (come pulgões)",
+    "locomocao": "voa e anda",
+    "reproducao": "ovípara",
+    "habitat": "jardins"
+   },
+   "legenda": "A joaninha é um inseto pequeno e vermelho com pintas pretas.",
+   "sabias": "As joaninhas são amigas dos agricultores: comem os pulgões que estragam as plantas!",
+   "quiz": {
+    "p": "O que come a joaninha?",
+    "o": [
+     "Pulgões",
+     "Erva",
+     "Peixe"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Ladybug",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/0oADEnspgZu",
+    "atribuicao": "\"Ladybug\" by jeremy, https://poly.pizza/m/0oADEnspgZu. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "19698f79-70f8-4a11-a70a-295cbc97145b.glb"
+   }
+  },
+  "caracol": {
+   "nome": "Caracol",
+   "tipo": "modelo",
+   "modelo": "modelos/caracol.glb",
+   "ficha": {
+    "classe": "Molusco",
+    "revestimento": "concha",
+    "alimentacao": "herbívoro",
+    "locomocao": "rasteja",
+    "reproducao": "ovíparo",
+    "habitat": "jardins húmidos"
+   },
+   "legenda": "O caracol é um molusco: tem o corpo mole protegido por uma concha.",
+   "sabias": "O caracol tem os olhos na ponta dos tentáculos de cima e anda muito devagar, deixando um rasto de baba.",
+   "quiz": {
+    "p": "O que protege o corpo mole do caracol?",
+    "o": [
+     "Uma concha",
+     "Penas",
+     "Pelos"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Snail",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/aZ_cT-AIu2y",
+    "atribuicao": "\"Snail\" by Poly by Google, https://poly.pizza/m/aZ_cT-AIu2y. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "decd423e-2f7e-4b48-930a-b6565e44a3a7.glb"
+   }
+  },
+  "aranha": {
+   "nome": "Aranha",
+   "tipo": "modelo",
+   "modelo": "modelos/aranha.glb",
+   "ficha": {
+    "classe": "Aracnídeo",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "carnívora",
+    "locomocao": "anda",
+    "reproducao": "ovípara",
+    "habitat": "casas, jardins e campos"
+   },
+   "legenda": "A aranha tem oito patas. Por isso não é um inseto: é um aracnídeo.",
+   "sabias": "A aranha fabrica o fio da teia dentro do próprio corpo. Esse fio é mais forte do que um fio de aço da mesma grossura!",
+   "quiz": {
+    "p": "Quantas patas tem a aranha?",
+    "o": [
+     "Seis",
+     "Oito",
+     "Dez"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Spider",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/7ky8XvFh9Wf",
+    "atribuicao": "\"Spider\" by jeremy, https://poly.pizza/m/7ky8XvFh9Wf. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "8275237b-360e-4c4e-97db-4cdf328a774e.glb"
+   }
+  },
+  "polvo": {
+   "nome": "Polvo",
+   "tipo": "modelo",
+   "modelo": "modelos/polvo.glb",
+   "ficha": {
+    "classe": "Molusco",
+    "revestimento": "pele nua",
+    "alimentacao": "carnívoro",
+    "locomocao": "nada",
+    "reproducao": "ovíparo",
+    "habitat": "mar"
+   },
+   "legenda": "O polvo é um molusco do mar com oito braços cheios de ventosas.",
+   "sabias": "O polvo tem três corações e consegue mudar de cor para se esconder!",
+   "quiz": {
+    "p": "Quantos braços tem o polvo?",
+    "o": [
+     "Quatro",
+     "Seis",
+     "Oito"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Octopus",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/6KQsV8qo5E0",
+    "atribuicao": "\"Octopus\" by jeremy, https://poly.pizza/m/6KQsV8qo5E0. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "e5fe7f1f-0b18-4ead-a831-2b2bd946f3a2.glb"
+   }
+  }
+ },
+ "creditos": "Ver CREDITOS.md",
+ "normalizar_tamanho": true
+}
