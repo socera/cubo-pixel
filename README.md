@@ -31,3 +31,13 @@ pacotes/<pacote>/
 | reciclagem | 5 ecopontos + 10 objetos (jogo de separar) | ~0,26 MB |
 | ciclo-da-agua | 6 cenas animadas | ~0,4 MB |
 | animais | 18 animais em 3 conjuntos | ~0,4 MB |
+
+## Cubo para imprimir
+
+`imprimir/cubo-pixel-imprimir.pdf` — planificação A4 (cubo de 6 cm) com os 6 marcadores ArUco 4×4 (ids 0–5).
+Cores das faces: 1 azul · 2 amarelo · 3 verde · 4 vermelho · 5 castanho · 6 roxo (iguais aos ecopontos no jogo da Reciclagem).
+
+## Motor
+
+`motor/cubo-pixel-motor.js` — código-fonte do motor de realidade aumentada (deteção com js-aruco2, MIT; desenho com three.js, MIT).
+`motor/CuboPixel.min.js` — versão compacta que vai, em base64, para o ficheiro `CuboPixel.html` do projeto Apps Script.
