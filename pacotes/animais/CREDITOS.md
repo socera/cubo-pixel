@@ -17,6 +17,9 @@ Modelos 3D de Poly Pizza (poly.pizza). Cada modelo mantém a licença original:
 - caracol.glb — "Snail" by Poly by Google, https://poly.pizza/m/aZ_cT-AIu2y. Licence at https://creativecommons.org/licenses/by/3.0
 - aranha.glb — "Spider" by jeremy, https://poly.pizza/m/7ky8XvFh9Wf. Licence at https://creativecommons.org/licenses/by/3.0
 - polvo.glb — "Octopus" by jeremy, https://poly.pizza/m/6KQsV8qo5E0. Licence at https://creativecommons.org/licenses/by/3.0
+- coelho.glb — "Rabbit" by Poly by Google, https://poly.pizza/m/9OBTRVYUSmt. Licence at https://creativecommons.org/licenses/by/3.0
+- cobra.glb — "Cobra" by Poly by Google, https://poly.pizza/m/f33vLGWNTV_. Licence at https://creativecommons.org/licenses/by/3.0
+- tartaruga.glb — "Turtle" by jeremy, https://poly.pizza/m/0Sylqo1dCfu. Licence at https://creativecommons.org/licenses/by/3.0
 
 Os modelos foram comprimidos para a internet das escolas.
 Textos escritos para o 3.º ano por Prof. Marco Couto · Bots & Kids.

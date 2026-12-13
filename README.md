@@ -30,4 +30,4 @@ pacotes/<pacote>/
 | sistema-solar | Sol, 8 planetas, Lua, Plutão, 5 naves | ~0,6 MB base + ~1,5 MB naves |
 | reciclagem | 5 ecopontos + 10 objetos (jogo de separar) | ~0,26 MB |
 | ciclo-da-agua | 6 cenas animadas | ~0,4 MB |
-| animais | 18 animais em 3 conjuntos | por descarregar |
+| animais | 18 animais em 3 conjuntos | ~0,4 MB |

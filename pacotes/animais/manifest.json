@@ -122,7 +122,6 @@
    "nome": "Coelho",
    "tipo": "modelo",
    "modelo": "modelos/coelho.glb",
-   "pendente": true,
    "ficha": {
     "classe": "Mamífero",
     "revestimento": "pelos",
@@ -145,9 +144,9 @@
    "fonte": {
     "titulo": "Rabbit",
     "licenca": "CC-BY 3.0",
-    "pagina": "https://poly.pizza/m/dyeBDJxhDwP",
-    "atribuicao": "\"Rabbit\" by Poly by Google, https://poly.pizza/m/dyeBDJxhDwP. Licence at https://creativecommons.org/licenses/by/3.0",
-    "ficheiro_original": "321c031a-ff6e-4cdb-9497-f386e41ed68f.glb"
+    "pagina": "https://poly.pizza/m/9OBTRVYUSmt",
+    "atribuicao": "\"Rabbit\" by Poly by Google, https://poly.pizza/m/9OBTRVYUSmt. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "78272c95-1b89-4afa-ba94-9d93e4dce0ee.glb"
    }
   },
   "leao": {
@@ -340,7 +339,6 @@
    "nome": "Tartaruga",
    "tipo": "modelo",
    "modelo": "modelos/tartaruga.glb",
-   "pendente": true,
    "ficha": {
     "classe": "Réptil",
     "revestimento": "carapaça",
@@ -363,9 +361,9 @@
    "fonte": {
     "titulo": "Turtle",
     "licenca": "CC-BY 3.0",
-    "pagina": "https://poly.pizza/m/c6n73UnGEP4",
-    "atribuicao": "\"Turtle\" by Poly by Google, https://poly.pizza/m/c6n73UnGEP4. Licence at https://creativecommons.org/licenses/by/3.0",
-    "ficheiro_original": "9cb91751-8639-4800-abd2-3ac61fe1aea5.glb"
+    "pagina": "https://poly.pizza/m/0Sylqo1dCfu",
+    "atribuicao": "\"Turtle\" by jeremy, https://poly.pizza/m/0Sylqo1dCfu. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "dd5284e5-8ed7-4005-8653-58fb365ebde0.glb"
    }
   },
   "ra": {
@@ -403,7 +401,6 @@
    "nome": "Cobra",
    "tipo": "modelo",
    "modelo": "modelos/cobra.glb",
-   "pendente": true,
    "ficha": {
     "classe": "Réptil",
     "revestimento": "escamas",
@@ -424,11 +421,11 @@
     "c": 0
    },
    "fonte": {
-    "titulo": "Snake",
+    "titulo": "Cobra",
     "licenca": "CC-BY 3.0",
-    "pagina": "https://poly.pizza/m/2ovwPNrRijL",
-    "atribuicao": "\"Snake\" by Poly by Google, https://poly.pizza/m/2ovwPNrRijL. Licence at https://creativecommons.org/licenses/by/3.0",
-    "ficheiro_original": "510ac0ee-7b6b-4d0f-b409-5d60f5181cc3.glb"
+    "pagina": "https://poly.pizza/m/f33vLGWNTV_",
+    "atribuicao": "\"Cobra\" by Poly by Google, https://poly.pizza/m/f33vLGWNTV_. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "e8e9a467-5ffd-45dd-8af8-3e1206ddc314.glb"
    }
   },
   "abelha": {
