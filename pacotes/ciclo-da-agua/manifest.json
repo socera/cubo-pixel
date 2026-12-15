@@ -1,63 +1,175 @@
 {
-  "id": "ciclo-da-agua",
-  "versao": 1,
-  "titulo": "Ciclo da Água",
-  "descricao": "Roda o cubo e segue a viagem da água: do mar para as nuvens, das nuvens para a terra e de volta ao mar.",
-  "cor": "#2f8fd6",
-  "icone": "💧",
-  "notas_peso": "As 6 cenas animadas juntas: cerca de 0,4 MB.",
-  "conjuntos": [
-    {
-      "id": "A",
-      "titulo": "A viagem da água",
-      "modo": "sequencia",
-      "faces": ["evaporacao", "condensacao", "precipitacao", "escoamento", "infiltracao", "estados"],
-      "instrucao": "Roda o cubo pela ordem das setas e descobre a viagem da água. Quando chegares ao fim… volta ao princípio: é um ciclo!"
-    }
-  ],
-  "itens": {
-    "evaporacao": {
-      "nome": "1 · Evaporação",
-      "tipo": "cena", "modelo": "modelos/evaporacao.glb", "animacao": "ciclo", "ordem": 1,
-      "legenda": "O Sol aquece a água dos mares, dos rios e dos lagos. A água transforma-se em vapor e sobe para o ar.",
-      "sabias": "O vapor de água é invisível! O «fumo» que vês a sair de uma panela já são gotinhas a formar-se.",
-      "quiz": { "p": "O que faz a água do mar subir para o ar?", "o": ["O calor do Sol", "O vento frio", "Os peixes"], "c": 0 }
-    },
-    "condensacao": {
-      "nome": "2 · Condensação",
-      "tipo": "cena", "modelo": "modelos/condensacao.glb", "animacao": "ciclo", "ordem": 2,
-      "legenda": "Lá em cima o ar é frio. O vapor arrefece e transforma-se em gotinhas muito pequenas, que se juntam e formam as nuvens.",
-      "sabias": "Quando bafejas para um vidro frio e ele fica embaciado, estás a ver a condensação a acontecer!",
-      "quiz": { "p": "De que são feitas as nuvens?", "o": ["De algodão", "De gotinhas de água", "De fumo"], "c": 1 }
-    },
-    "precipitacao": {
-      "nome": "3 · Precipitação",
-      "tipo": "cena", "modelo": "modelos/precipitacao.glb", "animacao": "ciclo", "ordem": 3,
-      "legenda": "As gotinhas das nuvens juntam-se, ficam pesadas e caem. Pode ser chuva, neve ou granizo.",
-      "sabias": "A neve e o granizo também são água, mas no estado sólido!",
-      "quiz": { "p": "Qual destas NÃO é uma forma de precipitação?", "o": ["Chuva", "Neve", "Arco-íris"], "c": 2 }
-    },
-    "escoamento": {
-      "nome": "4 · Escoamento",
-      "tipo": "cena", "modelo": "modelos/escoamento.glb", "animacao": "ciclo", "ordem": 4,
-      "legenda": "A água que cai nas montanhas corre pela terra, forma ribeiros e rios e chega ao mar.",
-      "sabias": "Quando a neve das montanhas derrete na primavera, os rios ficam com mais água.",
-      "quiz": { "p": "Para onde corre a água dos rios?", "o": ["Para o mar", "Para as nuvens", "Para o Sol"], "c": 0 }
-    },
-    "infiltracao": {
-      "nome": "5 · Infiltração",
-      "tipo": "cena", "modelo": "modelos/infiltracao.glb", "animacao": "ciclo", "ordem": 5,
-      "legenda": "Parte da água entra no solo, passa entre a terra e as pedras e forma águas subterrâneas. As plantas bebem esta água pelas raízes.",
-      "sabias": "A água das fontes e dos poços vem das águas subterrâneas!",
-      "quiz": { "p": "Como bebem as plantas a água do solo?", "o": ["Pelas folhas", "Pelas raízes", "Pelas flores"], "c": 1 }
-    },
-    "estados": {
-      "nome": "Os três estados da água",
-      "tipo": "cena", "modelo": "modelos/estados.glb", "animacao": "ciclo", "ordem": 6,
-      "legenda": "A água pode estar sólida (gelo e neve), líquida (a água que bebemos) ou gasosa (o vapor).",
-      "sabias": "A água gela a 0 °C e ferve a 100 °C. E a água da Terra é sempre a mesma: anda sempre a dar voltas neste ciclo!",
-      "quiz": { "p": "Em que estado está o gelo?", "o": ["Sólido", "Líquido", "Gasoso"], "c": 0 }
-    }
+ "id": "ciclo-da-agua",
+ "versao": 2,
+ "titulo": "Ciclo da Água",
+ "descricao": "Roda o cubo e segue a viagem da água: do mar para as nuvens, das nuvens para a terra e de volta ao mar.",
+ "cor": "#2f8fd6",
+ "icone": "💧",
+ "notas_peso": "As 6 cenas animadas juntas: cerca de 0,4 MB.",
+ "conjuntos": [
+  {
+   "id": "A",
+   "titulo": "A viagem da água",
+   "modo": "sequencia",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "instrucao": "Roda o cubo pela ordem das setas e descobre a viagem da água. Quando chegares ao fim… volta ao princípio: é um ciclo!"
+  }
+ ],
+ "itens": {
+  "evaporacao": {
+   "nome": "1 · Evaporação",
+   "tipo": "cena",
+   "modelo": "modelos/evaporacao.glb",
+   "animacao": "ciclo",
+   "ordem": 1,
+   "legenda": "O Sol aquece a água dos mares, dos rios e dos lagos. A água transforma-se em vapor e sobe para o ar.",
+   "sabias": "O vapor de água é invisível! O «fumo» que vês a sair de uma panela já são gotinhas a formar-se.",
+   "quiz": {
+    "p": "O que faz a água do mar subir para o ar?",
+    "o": [
+     "O calor do Sol",
+     "O vento frio",
+     "Os peixes"
+    ],
+    "c": 0
+   }
   },
-  "creditos": "Ver CREDITOS.md"
+  "condensacao": {
+   "nome": "2 · Condensação",
+   "tipo": "cena",
+   "modelo": "modelos/condensacao.glb",
+   "animacao": "ciclo",
+   "ordem": 2,
+   "legenda": "Lá em cima o ar é frio. O vapor arrefece e transforma-se em gotinhas muito pequenas, que se juntam e formam as nuvens.",
+   "sabias": "Quando bafejas para um vidro frio e ele fica embaciado, estás a ver a condensação a acontecer!",
+   "quiz": {
+    "p": "De que são feitas as nuvens?",
+    "o": [
+     "De algodão",
+     "De gotinhas de água",
+     "De fumo"
+    ],
+    "c": 1
+   }
+  },
+  "precipitacao": {
+   "nome": "3 · Precipitação",
+   "tipo": "cena",
+   "modelo": "modelos/precipitacao.glb",
+   "animacao": "ciclo",
+   "ordem": 3,
+   "legenda": "As gotinhas das nuvens juntam-se, ficam pesadas e caem. Pode ser chuva, neve ou granizo.",
+   "sabias": "A neve e o granizo também são água, mas no estado sólido!",
+   "quiz": {
+    "p": "Qual destas NÃO é uma forma de precipitação?",
+    "o": [
+     "Chuva",
+     "Neve",
+     "Arco-íris"
+    ],
+    "c": 2
+   }
+  },
+  "escoamento": {
+   "nome": "4 · Escoamento",
+   "tipo": "cena",
+   "modelo": "modelos/escoamento.glb",
+   "animacao": "ciclo",
+   "ordem": 4,
+   "legenda": "A água que cai nas montanhas corre pela terra, forma ribeiros e rios e chega ao mar.",
+   "sabias": "Quando a neve das montanhas derrete na primavera, os rios ficam com mais água.",
+   "quiz": {
+    "p": "Para onde corre a água dos rios?",
+    "o": [
+     "Para o mar",
+     "Para as nuvens",
+     "Para o Sol"
+    ],
+    "c": 0
+   }
+  },
+  "infiltracao": {
+   "nome": "5 · Infiltração",
+   "tipo": "cena",
+   "modelo": "modelos/infiltracao.glb",
+   "animacao": "ciclo",
+   "ordem": 5,
+   "legenda": "Parte da água entra no solo, passa entre a terra e as pedras e forma águas subterrâneas. As plantas bebem esta água pelas raízes.",
+   "sabias": "A água das fontes e dos poços vem das águas subterrâneas!",
+   "quiz": {
+    "p": "Como bebem as plantas a água do solo?",
+    "o": [
+     "Pelas folhas",
+     "Pelas raízes",
+     "Pelas flores"
+    ],
+    "c": 1
+   }
+  },
+  "estados": {
+   "nome": "Os três estados da água",
+   "tipo": "cena",
+   "modelo": "modelos/estados.glb",
+   "animacao": "ciclo",
+   "ordem": 6,
+   "legenda": "A água pode estar sólida (gelo e neve), líquida (a água que bebemos) ou gasosa (o vapor).",
+   "sabias": "A água gela a 0 °C e ferve a 100 °C. E a água da Terra é sempre a mesma: anda sempre a dar voltas neste ciclo!",
+   "quiz": {
+    "p": "Em que estado está o gelo?",
+    "o": [
+     "Sólido",
+     "Líquido",
+     "Gasoso"
+    ],
+    "c": 0
+   }
+  }
+ },
+ "creditos": [
+  "As 6 cenas 3D animadas foram desenhadas por computador pela Bots & Kids para o Cubo Pixel, sem usar ficheiros de terceiros.",
+  "Textos escritos para o 3.º ano por Prof. Marco Couto · Bots & Kids."
+ ],
+ "medalha": {
+  "nome": "Guardião da Água",
+  "icone": "💧",
+  "cor": "#5fb0e0"
+ },
+ "missoes": [
+  {
+   "id": "viagem",
+   "t": "ver",
+   "texto": "Segue a viagem toda da água (6 etapas)"
+  },
+  {
+   "id": "ordem",
+   "t": "ordem",
+   "ordem": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao"
+   ],
+   "texto": "Põe as etapas da viagem da água pela ordem certa"
+  },
+  {
+   "id": "curiosidades",
+   "t": "sabias",
+   "n": 3,
+   "texto": "Descobre 3 curiosidades («Sabias que…?»)"
+  },
+  {
+   "id": "desafios",
+   "t": "quiz",
+   "n": 4,
+   "texto": "Acerta em 4 desafios do Ciclo da Água"
+  }
+ ]
 }
