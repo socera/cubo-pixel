@@ -1,11 +1,12 @@
 # Cubo Pixel · pacotes temáticos
 
 Conteúdos de realidade aumentada do **Cubo Pixel** (app «Robô Pixel», Bots & Kids).
-A app só descarrega um pacote quando o aluno o abre, através da CDN jsDelivr:
+Desde a v2, tudo é servido pelo GitHub Pages deste repositório (https://socera.github.io/cubo-pixel):
+a app só descarrega um pacote quando o aluno o abre, e guarda-o no aparelho (Cache Storage) para as vezes seguintes.
 
-```
-https://cdn.jsdelivr.net/gh/socera/cubo-pixel@v1/pacotes/<pacote>/manifest.json
-```
+- `ra.html` — página da câmara (realidade aumentada), aberta a partir da app com uma senha temporária.
+- `demo.html` — demonstração (sem ligação à app; o progresso fica no aparelho).
+- `vendor/three-cubo.js` — three.js 0.170 (MIT) com GLTFLoader e MeshoptDecoder, num só ficheiro.
 
 ## Estrutura de um pacote
 
@@ -14,7 +15,9 @@ pacotes/<pacote>/
   manifest.json   itens, faces do cubo, legendas, «Sabias que…?», quiz
   tex/            texturas (JPEG 1024×512, máx. ~100 KB)
   modelos/        modelos 3D .glb (meshopt + WebP; base ≤ 300 KB, «pesado» até ~650 KB)
-  CREDITOS.md     origem e licença de cada ficheiro
+  CREDITOS.md     origem e licença de cada ficheiro (repetida em «creditos» no manifest, para o ecrã «Créditos»)
+
+O manifest tem ainda `medalha` (nome, ícone, cor) e `missoes` (tipos: ver, achar, ordem, sabias, quiz, jogo).
 ```
 
 ## Regras (internet fraca das escolas)

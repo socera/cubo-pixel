@@ -1,0 +1,2377 @@
+{
+ "id": "animais",
+ "versao": 3,
+ "titulo": "Animais",
+ "descricao": "Mais de 60 animais: conhece-os e descobre como se classificam (revestimento, alimentação, locomoção e reprodução).",
+ "cor": "#e8792b",
+ "icone": "🐾",
+ "conjuntos": [
+  {
+   "titulo": "Mamíferos da quinta",
+   "faces": [
+    "vaca",
+    "gato",
+    "coelho",
+    "cavalo",
+    "porco",
+    "ovelha",
+    "lama",
+    "cao",
+    "cabra",
+    "hamster"
+   ]
+  },
+  {
+   "titulo": "Mamíferos selvagens",
+   "faces": [
+    "leao",
+    "morcego",
+    "zebra",
+    "lobo",
+    "raposa",
+    "tigre",
+    "elefante",
+    "girafa",
+    "urso",
+    "macaco",
+    "babuino",
+    "canguru",
+    "coala",
+    "rinoceronte",
+    "antilope",
+    "gato-bravo",
+    "coiote",
+    "guaxinim",
+    "texugo",
+    "doninha-fedorenta",
+    "porco-espinho",
+    "papa-formigas",
+    "preguica",
+    "capivara"
+   ]
+  },
+  {
+   "titulo": "Mamíferos do mar",
+   "faces": [
+    "golfinho",
+    "baleia",
+    "foca",
+    "morsa",
+    "manatim",
+    "narval"
+   ]
+  },
+  {
+   "titulo": "Aves",
+   "faces": [
+    "galinha",
+    "pinguim",
+    "pato",
+    "papagaio",
+    "arara",
+    "avestruz",
+    "emu",
+    "abutre",
+    "passaro"
+   ]
+  },
+  {
+   "titulo": "Peixes, répteis e anfíbios",
+   "faces": [
+    "peixe",
+    "tartaruga",
+    "cobra",
+    "ra",
+    "lagarto",
+    "salamandra"
+   ]
+  },
+  {
+   "titulo": "Animais sem esqueleto interno",
+   "faces": [
+    "abelha",
+    "borboleta",
+    "joaninha",
+    "caracol",
+    "aranha",
+    "polvo",
+    "formiga",
+    "libelula",
+    "caranguejo",
+    "escorpiao",
+    "alforreca",
+    "estrela-do-mar"
+   ]
+  }
+ ],
+ "jogos": [
+  {
+   "id": "quem-sou",
+   "titulo": "Quem sou eu?",
+   "instrucao": "Lê as pistas da ficha e roda o cubo até encontrares o animal certo."
+  },
+  {
+   "id": "agrupar",
+   "titulo": "Que tipo de animal é?",
+   "instrucao": "Aparece um animal: diz se é mamífero, ave, peixe, réptil, anfíbio ou invertebrado."
+  }
+ ],
+ "itens": {
+  "vaca": {
+   "nome": "Vaca",
+   "tipo": "modelo",
+   "modelo": "modelos/vaca.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívora",
+    "locomocao": "anda",
+    "reproducao": "vivípara",
+    "habitat": "quinta"
+   },
+   "legenda": "A vaca é um mamífero: os bezerros nascem da barriga da mãe e mamam leite.",
+   "sabias": "A vaca rumina: engole a erva, depois volta a mastigá-la com calma. O estômago dela tem quatro partes!",
+   "quiz": {
+    "p": "O que come a vaca?",
+    "o": [
+     "Erva e plantas",
+     "Peixe",
+     "Insetos"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Cow",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/5XSc2Fka3F",
+    "atribuicao": "\"Cow\" by Quaternius, https://poly.pizza/m/5XSc2Fka3F. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "48c5f4af-07d6-4493-a261-0919967afe85.glb"
+   }
+  },
+  "gato": {
+   "nome": "Gato",
+   "tipo": "modelo",
+   "modelo": "modelos/gato.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda e salta",
+    "reproducao": "vivíparo",
+    "habitat": "casa"
+   },
+   "legenda": "O gato é um mamífero carnívoro. Tem bigodes que o ajudam a orientar-se no escuro.",
+   "sabias": "O gato consegue cair de pé porque roda o corpo no ar muito depressa.",
+   "quiz": {
+    "p": "Como nascem os gatinhos?",
+    "o": [
+     "De ovos",
+     "Da barriga da mãe",
+     "De sementes"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Cat",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/6dM1J6f6pm9",
+    "atribuicao": "\"Cat\" by Poly by Google, https://poly.pizza/m/6dM1J6f6pm9. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "5d32eb38-9546-4ce4-aa77-bcef9328ee61.glb"
+   }
+  },
+  "coelho": {
+   "nome": "Coelho",
+   "tipo": "modelo",
+   "modelo": "modelos/coelho.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívoro",
+    "locomocao": "salta",
+    "reproducao": "vivíparo",
+    "habitat": "campo e tocas"
+   },
+   "legenda": "O coelho vive em tocas debaixo da terra e desloca-se aos saltos.",
+   "sabias": "Os dentes da frente do coelho nunca param de crescer. Por isso ele está sempre a roer!",
+   "quiz": {
+    "p": "Como se desloca o coelho?",
+    "o": [
+     "Aos saltos",
+     "A nadar",
+     "A voar"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Rabbit",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/9OBTRVYUSmt",
+    "atribuicao": "\"Rabbit\" by Poly by Google, https://poly.pizza/m/9OBTRVYUSmt. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "78272c95-1b89-4afa-ba94-9d93e4dce0ee.glb"
+   }
+  },
+  "leao": {
+   "nome": "Leão",
+   "tipo": "modelo",
+   "modelo": "modelos/leao.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "savana"
+   },
+   "legenda": "O leão vive em grupos na savana africana. Só os machos têm juba.",
+   "sabias": "O rugido do leão pode ouvir-se a vários quilómetros de distância!",
+   "quiz": {
+    "p": "O leão é…",
+    "o": [
+     "Herbívoro",
+     "Carnívoro",
+     "Omnívoro"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Lion",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/daMBBUnd9c9",
+    "atribuicao": "\"Lion\" by Poly by Google, https://poly.pizza/m/daMBBUnd9c9. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "06179493-230c-43e4-b67a-420e7871fbbf.glb"
+   }
+  },
+  "golfinho": {
+   "nome": "Golfinho",
+   "tipo": "modelo",
+   "modelo": "modelos/golfinho.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele nua",
+    "alimentacao": "carnívoro",
+    "locomocao": "nada",
+    "reproducao": "vivíparo",
+    "habitat": "mar"
+   },
+   "legenda": "O golfinho vive no mar, mas não é um peixe: é um mamífero e respira ar.",
+   "sabias": "O golfinho respira por um buraco no alto da cabeça, o espiráculo. Tem de vir à superfície para respirar!",
+   "quiz": {
+    "p": "O golfinho é um peixe?",
+    "o": [
+     "Sim",
+     "Não, é um mamífero",
+     "Não, é uma ave"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Dolphin",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/3LzFgI3GLO",
+    "atribuicao": "\"Dolphin\" by Quaternius, https://poly.pizza/m/3LzFgI3GLO. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "fcea284f-cafc-4be1-a701-2a0fd811ad5c.glb"
+   }
+  },
+  "morcego": {
+   "nome": "Morcego",
+   "tipo": "modelo",
+   "modelo": "modelos/morcego.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro (come insetos)",
+    "locomocao": "voa",
+    "reproducao": "vivíparo",
+    "habitat": "grutas e árvores"
+   },
+   "legenda": "O morcego é o único mamífero que consegue voar a sério.",
+   "sabias": "O morcego «vê» com os ouvidos: emite sons e ouve o eco para encontrar os insetos no escuro.",
+   "quiz": {
+    "p": "Qual é o único mamífero que voa?",
+    "o": [
+     "Morcego",
+     "Galinha",
+     "Abelha"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Bat",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/5_XBqyrOY7x",
+    "atribuicao": "\"Bat\" by Poly by Google, https://poly.pizza/m/5_XBqyrOY7x. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "72d8cae6-ffb2-4e09-87f1-58b970ef9534.glb"
+   }
+  },
+  "galinha": {
+   "nome": "Galinha",
+   "tipo": "modelo",
+   "modelo": "modelos/galinha.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "omnívora",
+    "locomocao": "anda (e voa pouco)",
+    "reproducao": "ovípara",
+    "habitat": "quinta"
+   },
+   "legenda": "A galinha é uma ave: tem penas, bico e põe ovos.",
+   "sabias": "Os pintainhos saem do ovo ao fim de cerca de 21 dias.",
+   "quiz": {
+    "p": "Como nascem os pintainhos?",
+    "o": [
+     "De ovos",
+     "Da barriga da mãe",
+     "De sementes"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "chicken",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/87XZ2kDlAhh",
+    "atribuicao": "\"chicken\" by Maf'j Alvarez, https://poly.pizza/m/87XZ2kDlAhh. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "2f50f073-2306-4834-8231-c9b2a12d099f.glb"
+   }
+  },
+  "pinguim": {
+   "nome": "Pinguim",
+   "tipo": "modelo",
+   "modelo": "modelos/pinguim.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "carnívoro (come peixe)",
+    "locomocao": "nada e anda",
+    "reproducao": "ovíparo",
+    "habitat": "zonas muito frias"
+   },
+   "legenda": "O pinguim é uma ave que não voa, mas é um ótimo nadador.",
+   "sabias": "As asas do pinguim funcionam como barbatanas debaixo de água!",
+   "quiz": {
+    "p": "O pinguim voa?",
+    "o": [
+     "Sim, muito alto",
+     "Não, mas nada muito bem",
+     "Só à noite"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Penguin",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/fBXvsC6pe_V",
+    "atribuicao": "\"Penguin\" by Poly by Google, https://poly.pizza/m/fBXvsC6pe_V. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "f242d6d3-67cd-41b4-ae93-4cfd0acf8b5e.glb"
+   }
+  },
+  "peixe": {
+   "nome": "Peixe",
+   "tipo": "modelo",
+   "modelo": "modelos/peixe.glb",
+   "ficha": {
+    "classe": "Peixe",
+    "revestimento": "escamas",
+    "alimentacao": "depende da espécie",
+    "locomocao": "nada",
+    "reproducao": "ovíparo",
+    "habitat": "água doce e salgada"
+   },
+   "legenda": "Os peixes vivem na água, têm barbatanas e o corpo coberto de escamas.",
+   "sabias": "Os peixes respiram debaixo de água pelas brânquias (guelras).",
+   "quiz": {
+    "p": "Por onde respiram os peixes?",
+    "o": [
+     "Pelos pulmões",
+     "Pelas brânquias",
+     "Pelo nariz"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Fish",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/BEcU9rjiAq",
+    "atribuicao": "\"Fish\" by Quaternius, https://poly.pizza/m/BEcU9rjiAq. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "6805b99c-5fd7-4aab-bf57-3bb645e1108a.glb"
+   }
+  },
+  "tartaruga": {
+   "nome": "Tartaruga",
+   "tipo": "modelo",
+   "modelo": "modelos/tartaruga.glb",
+   "ficha": {
+    "classe": "Réptil",
+    "revestimento": "carapaça",
+    "alimentacao": "depende da espécie (a tartaruga-de-terra é herbívora)",
+    "locomocao": "anda e nada",
+    "reproducao": "ovípara",
+    "habitat": "terra e mar"
+   },
+   "legenda": "A tartaruga é um réptil que transporta a casa às costas: a carapaça.",
+   "sabias": "As tartarugas-marinhas põem os ovos na areia da praia e as crias correm sozinhas para o mar.",
+   "quiz": {
+    "p": "Como se chama a «casa» da tartaruga?",
+    "o": [
+     "Concha",
+     "Carapaça",
+     "Toca"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Turtle",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/0Sylqo1dCfu",
+    "atribuicao": "\"Turtle\" by jeremy, https://poly.pizza/m/0Sylqo1dCfu. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "dd5284e5-8ed7-4005-8653-58fb365ebde0.glb"
+   }
+  },
+  "ra": {
+   "nome": "Rã",
+   "tipo": "modelo",
+   "modelo": "modelos/ra.glb",
+   "ficha": {
+    "classe": "Anfíbio",
+    "revestimento": "pele nua e húmida",
+    "alimentacao": "carnívora (come insetos)",
+    "locomocao": "salta e nada",
+    "reproducao": "ovípara",
+    "habitat": "charcos e rios"
+   },
+   "legenda": "A rã é um anfíbio: começa a vida na água e depois vive também em terra.",
+   "sabias": "A rã nasce como girino, com cauda e sem patas. Depois vai mudando até ficar rã!",
+   "quiz": {
+    "p": "Como se chama a rã quando é bebé?",
+    "o": [
+     "Girino",
+     "Pintainho",
+     "Lagarta"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Frog",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/07-wJ9bkzul",
+    "atribuicao": "\"Frog\" by jeremy, https://poly.pizza/m/07-wJ9bkzul. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "e5c99b64-ccfe-4781-bbf9-00170e506246.glb"
+   }
+  },
+  "cobra": {
+   "nome": "Cobra",
+   "tipo": "modelo",
+   "modelo": "modelos/cobra.glb",
+   "ficha": {
+    "classe": "Réptil",
+    "revestimento": "escamas",
+    "alimentacao": "carnívora",
+    "locomocao": "rasteja",
+    "reproducao": "ovípara (a maioria)",
+    "habitat": "campo e florestas"
+   },
+   "legenda": "A cobra é um réptil sem patas que se desloca a rastejar.",
+   "sabias": "A cobra deita fora a pele velha de vez em quando e fica com uma pele nova!",
+   "quiz": {
+    "p": "Como se desloca a cobra?",
+    "o": [
+     "Rasteja",
+     "Voa",
+     "Salta"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Cobra",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/f33vLGWNTV_",
+    "atribuicao": "\"Cobra\" by Poly by Google, https://poly.pizza/m/f33vLGWNTV_. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "e8e9a467-5ffd-45dd-8af8-3e1206ddc314.glb"
+   }
+  },
+  "abelha": {
+   "nome": "Abelha",
+   "tipo": "modelo",
+   "modelo": "modelos/abelha.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "herbívora (néctar e pólen)",
+    "locomocao": "voa",
+    "reproducao": "ovípara",
+    "habitat": "colmeias e jardins"
+   },
+   "legenda": "A abelha é um inseto: tem seis patas e o corpo dividido em três partes.",
+   "sabias": "As abelhas levam o pólen de flor em flor e assim ajudam as plantas a dar frutos!",
+   "quiz": {
+    "p": "Quantas patas tem um inseto?",
+    "o": [
+     "Quatro",
+     "Seis",
+     "Oito"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Bee",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza/m/HvfIku26CK",
+    "atribuicao": "\"Bee\" by Quaternius, https://poly.pizza/m/HvfIku26CK. Licence at https://creativecommons.org/publicdomain/zero/1.0/",
+    "ficheiro_original": "1dbebe1f-7ef7-4886-ae25-4395b1dae452.glb"
+   }
+  },
+  "borboleta": {
+   "nome": "Borboleta",
+   "tipo": "modelo",
+   "modelo": "modelos/borboleta.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "herbívora (néctar)",
+    "locomocao": "voa",
+    "reproducao": "ovípara",
+    "habitat": "jardins e campos"
+   },
+   "legenda": "A borboleta é um inseto com asas coloridas que se alimenta do néctar das flores.",
+   "sabias": "Antes de ser borboleta, foi lagarta e crisálida. A esta transformação chama-se metamorfose!",
+   "quiz": {
+    "p": "Antes de ser borboleta, o que foi?",
+    "o": [
+     "Lagarta",
+     "Girino",
+     "Pintainho"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Butterfly",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/2ZwYwkTVnfG",
+    "atribuicao": "\"Butterfly\" by Poly by Google, https://poly.pizza/m/2ZwYwkTVnfG. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "0e5ff9e3-34e9-49be-81dd-5755aaab0b42.glb"
+   }
+  },
+  "joaninha": {
+   "nome": "Joaninha",
+   "tipo": "modelo",
+   "modelo": "modelos/joaninha.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "carnívora (come pulgões)",
+    "locomocao": "voa e anda",
+    "reproducao": "ovípara",
+    "habitat": "jardins"
+   },
+   "legenda": "A joaninha é um inseto pequeno e vermelho com pintas pretas.",
+   "sabias": "As joaninhas são amigas dos agricultores: comem os pulgões que estragam as plantas!",
+   "quiz": {
+    "p": "O que come a joaninha?",
+    "o": [
+     "Pulgões",
+     "Erva",
+     "Peixe"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Ladybug",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/0oADEnspgZu",
+    "atribuicao": "\"Ladybug\" by jeremy, https://poly.pizza/m/0oADEnspgZu. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "19698f79-70f8-4a11-a70a-295cbc97145b.glb"
+   }
+  },
+  "caracol": {
+   "nome": "Caracol",
+   "tipo": "modelo",
+   "modelo": "modelos/caracol.glb",
+   "ficha": {
+    "classe": "Molusco",
+    "revestimento": "concha",
+    "alimentacao": "herbívoro",
+    "locomocao": "rasteja",
+    "reproducao": "ovíparo",
+    "habitat": "jardins húmidos"
+   },
+   "legenda": "O caracol é um molusco: tem o corpo mole protegido por uma concha.",
+   "sabias": "O caracol tem os olhos na ponta dos tentáculos de cima e anda muito devagar, deixando um rasto de baba.",
+   "quiz": {
+    "p": "O que protege o corpo mole do caracol?",
+    "o": [
+     "Uma concha",
+     "Penas",
+     "Pelos"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Snail",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/aZ_cT-AIu2y",
+    "atribuicao": "\"Snail\" by Poly by Google, https://poly.pizza/m/aZ_cT-AIu2y. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "decd423e-2f7e-4b48-930a-b6565e44a3a7.glb"
+   }
+  },
+  "aranha": {
+   "nome": "Aranha",
+   "tipo": "modelo",
+   "modelo": "modelos/aranha.glb",
+   "ficha": {
+    "classe": "Aracnídeo",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "carnívora",
+    "locomocao": "anda",
+    "reproducao": "ovípara",
+    "habitat": "casas, jardins e campos"
+   },
+   "legenda": "A aranha tem oito patas. Por isso não é um inseto: é um aracnídeo.",
+   "sabias": "A aranha fabrica o fio da teia dentro do próprio corpo. Esse fio é mais forte do que um fio de aço da mesma grossura!",
+   "quiz": {
+    "p": "Quantas patas tem a aranha?",
+    "o": [
+     "Seis",
+     "Oito",
+     "Dez"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Spider",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/7ky8XvFh9Wf",
+    "atribuicao": "\"Spider\" by jeremy, https://poly.pizza/m/7ky8XvFh9Wf. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "8275237b-360e-4c4e-97db-4cdf328a774e.glb"
+   }
+  },
+  "polvo": {
+   "nome": "Polvo",
+   "tipo": "modelo",
+   "modelo": "modelos/polvo.glb",
+   "ficha": {
+    "classe": "Molusco",
+    "revestimento": "pele nua",
+    "alimentacao": "carnívoro",
+    "locomocao": "nada",
+    "reproducao": "ovíparo",
+    "habitat": "mar"
+   },
+   "legenda": "O polvo é um molusco do mar com oito braços cheios de ventosas.",
+   "sabias": "O polvo tem três corações e consegue mudar de cor para se esconder!",
+   "quiz": {
+    "p": "Quantos braços tem o polvo?",
+    "o": [
+     "Quatro",
+     "Seis",
+     "Oito"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Octopus",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza/m/6KQsV8qo5E0",
+    "atribuicao": "\"Octopus\" by jeremy, https://poly.pizza/m/6KQsV8qo5E0. Licence at https://creativecommons.org/licenses/by/3.0",
+    "ficheiro_original": "e5fe7f1f-0b18-4ead-a831-2b2bd946f3a2.glb"
+   }
+  },
+  "cavalo": {
+   "nome": "Cavalo",
+   "tipo": "modelo",
+   "modelo": "modelos/cavalo.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívoro",
+    "locomocao": "anda, trota e galopa",
+    "reproducao": "vivíparo",
+    "habitat": "quinta e campo"
+   },
+   "legenda": "O cavalo é um mamífero forte e rápido que pode ajudar as pessoas no trabalho do campo.",
+   "sabias": "Os cavalos conseguem dormir de pé! Só se deitam para um sono mais profundo.",
+   "quiz": {
+    "p": "Como se chama a cria do cavalo?",
+    "o": [
+     "Cordeiro",
+     "Potro",
+     "Bezerro"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Horse",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Farm Animal Pack»)",
+    "atribuicao": "\"Horse\" by Quaternius, Poly Pizza (pacote «Farm Animal Pack»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "porco": {
+   "nome": "Porco",
+   "tipo": "modelo",
+   "modelo": "modelos/porco.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos curtos e finos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda",
+    "reproducao": "vivíparo",
+    "habitat": "quinta"
+   },
+   "legenda": "O porco é um mamífero da quinta que come quase tudo: é omnívoro.",
+   "sabias": "Os porcos rebolam na lama para se refrescarem, porque quase não transpiram.",
+   "quiz": {
+    "p": "O que quer dizer que o porco é omnívoro?",
+    "o": [
+     "Só come carne",
+     "Come plantas e animais",
+     "Só come erva"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Pig",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Farm Animal Pack»)",
+    "atribuicao": "\"Pig\" by Quaternius, Poly Pizza (pacote «Farm Animal Pack»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "ovelha": {
+   "nome": "Ovelha",
+   "tipo": "modelo",
+   "modelo": "modelos/ovelha.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "lã",
+    "alimentacao": "herbívora",
+    "locomocao": "anda",
+    "reproducao": "vivípara",
+    "habitat": "quinta e montanha"
+   },
+   "legenda": "A ovelha é um mamífero coberto de lã. Com essa lã fazem-se camisolas e mantas.",
+   "sabias": "Uma ovelha pode dar, de uma só vez, lã suficiente para fazer várias camisolas!",
+   "quiz": {
+    "p": "Que material nos dá a ovelha?",
+    "o": [
+     "Seda",
+     "Algodão",
+     "Lã"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Sheep",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Farm Animal Pack»)",
+    "atribuicao": "\"Sheep\" by Quaternius, Poly Pizza (pacote «Farm Animal Pack»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "lama": {
+   "nome": "Lama",
+   "tipo": "modelo",
+   "modelo": "modelos/lama.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "lã",
+    "alimentacao": "herbívora",
+    "locomocao": "anda",
+    "reproducao": "vivípara",
+    "habitat": "montanhas da América do Sul"
+   },
+   "legenda": "A lama é um mamífero das montanhas dos Andes, na América do Sul, usado para transportar cargas.",
+   "sabias": "Quando se zanga, a lama pode cuspir!",
+   "quiz": {
+    "p": "Onde vivem as lamas?",
+    "o": [
+     "No Polo Norte",
+     "Nas montanhas da América do Sul",
+     "No deserto do Sara"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Llama",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Farm Animal Pack»)",
+    "atribuicao": "\"Llama\" by Quaternius, Poly Pizza (pacote «Farm Animal Pack»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "cao": {
+   "nome": "Cão",
+   "tipo": "modelo",
+   "modelo": "modelos/cao.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "casas e quintas"
+   },
+   "legenda": "O cão é um mamífero e foi o primeiro animal a viver com as pessoas. Este é da raça pug.",
+   "sabias": "O focinho do cão é tão sensível que consegue encontrar pessoas e objetos só pelo cheiro!",
+   "quiz": {
+    "p": "Que sentido o cão tem muito apurado?",
+    "o": [
+     "A visão das cores",
+     "O olfato (cheiro)",
+     "O paladar"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Pug",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Farm Animal Pack»)",
+    "atribuicao": "\"Pug\" by Quaternius, Poly Pizza (pacote «Farm Animal Pack»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "cabra": {
+   "nome": "Cabra",
+   "tipo": "modelo",
+   "modelo": "modelos/cabra.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívora",
+    "locomocao": "anda e trepa",
+    "reproducao": "vivípara",
+    "habitat": "quinta e montanha"
+   },
+   "legenda": "A cabra é um mamífero que trepa rochas com muita facilidade. Do seu leite faz-se queijo.",
+   "sabias": "As cabras têm a pupila dos olhos em forma de retângulo: assim veem quase tudo à sua volta.",
+   "quiz": {
+    "p": "O que se faz com o leite de cabra?",
+    "o": [
+     "Mel",
+     "Lã",
+     "Queijo"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Goat",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Goat\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "zebra": {
+   "nome": "Zebra",
+   "tipo": "modelo",
+   "modelo": "modelos/zebra.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos às riscas",
+    "alimentacao": "herbívora",
+    "locomocao": "anda, trota e galopa",
+    "reproducao": "vivípara",
+    "habitat": "savana africana"
+   },
+   "legenda": "A zebra é um mamífero da savana africana, parente do cavalo, com riscas pretas e brancas.",
+   "sabias": "Não há duas zebras com as riscas iguais, tal como as nossas impressões digitais!",
+   "quiz": {
+    "p": "De que animal é parente a zebra?",
+    "o": [
+     "Do cavalo",
+     "Da girafa",
+     "Do tigre"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Zebra",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Farm Animal Pack»)",
+    "atribuicao": "\"Zebra\" by Quaternius, Poly Pizza (pacote «Farm Animal Pack»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "lobo": {
+   "nome": "Lobo",
+   "tipo": "modelo",
+   "modelo": "modelos/lobo.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "florestas e montanhas"
+   },
+   "legenda": "O lobo é um mamífero carnívoro que vive e caça em grupo, a alcateia.",
+   "sabias": "Em Portugal ainda há lobos-ibéricos, sobretudo nas serras do Norte. É uma espécie protegida.",
+   "quiz": {
+    "p": "Como se chama um grupo de lobos?",
+    "o": [
+     "Rebanho",
+     "Cardume",
+     "Alcateia"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Wolf",
+    "licenca": "CC0 1.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Wolf\" by Quaternius, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/publicdomain/zero/1.0/"
+   }
+  },
+  "raposa": {
+   "nome": "Raposa",
+   "tipo": "modelo",
+   "modelo": "modelos/raposa.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívora",
+    "locomocao": "anda e corre",
+    "reproducao": "vivípara",
+    "habitat": "campos e florestas"
+   },
+   "legenda": "A raposa é um mamífero com uma cauda grande e farfalhuda, que vive em tocas.",
+   "sabias": "A raposa ouve tão bem que consegue ouvir um rato a andar debaixo da neve!",
+   "quiz": {
+    "p": "Onde vive a raposa?",
+    "o": [
+     "Numa colmeia",
+     "Num ninho",
+     "Numa toca"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Fox",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Fox\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "tigre": {
+   "nome": "Tigre",
+   "tipo": "modelo",
+   "modelo": "modelos/tigre.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos às riscas",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda, corre e nada",
+    "reproducao": "vivíparo",
+    "habitat": "florestas da Ásia"
+   },
+   "legenda": "O tigre é o maior felino do mundo e caça sozinho nas florestas da Ásia.",
+   "sabias": "Ao contrário do gato, o tigre gosta de água e é um ótimo nadador.",
+   "quiz": {
+    "p": "O tigre é parente de que animal?",
+    "o": [
+     "Do cão",
+     "Do urso",
+     "Do gato"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Tiger",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Tiger\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "elefante": {
+   "nome": "Elefante",
+   "tipo": "modelo",
+   "modelo": "modelos/elefante.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele grossa com poucos pelos",
+    "alimentacao": "herbívoro",
+    "locomocao": "anda",
+    "reproducao": "vivíparo",
+    "habitat": "savanas e florestas de África e da Ásia"
+   },
+   "legenda": "O elefante é o maior animal que vive em terra. Usa a tromba para comer, beber e cheirar.",
+   "sabias": "A tromba do elefante tem milhares de músculos e consegue apanhar desde uma pequena fruta até um tronco!",
+   "quiz": {
+    "p": "Para que usa o elefante a tromba?",
+    "o": [
+     "Para voar",
+     "Para nadar debaixo de água",
+     "Para comer, beber e cheirar"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Elephant",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Elephant\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "girafa": {
+   "nome": "Girafa",
+   "tipo": "modelo",
+   "modelo": "modelos/girafa.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos com manchas",
+    "alimentacao": "herbívora",
+    "locomocao": "anda e galopa",
+    "reproducao": "vivípara",
+    "habitat": "savana africana"
+   },
+   "legenda": "A girafa é o animal mais alto do mundo: o pescoço comprido ajuda-a a comer as folhas do cimo das árvores.",
+   "sabias": "A língua da girafa é escura e tão comprida que consegue limpar as próprias orelhas!",
+   "quiz": {
+    "p": "Porque é que a girafa tem o pescoço tão comprido?",
+    "o": [
+     "Para comer as folhas do cimo das árvores",
+     "Para nadar",
+     "Para dormir"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Giraffe",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Giraffe\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "urso": {
+   "nome": "Urso",
+   "tipo": "modelo",
+   "modelo": "modelos/urso.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda e trepa",
+    "reproducao": "vivíparo",
+    "habitat": "florestas e montanhas"
+   },
+   "legenda": "O urso é um mamífero grande e forte que come frutos, mel, peixe e pequenos animais.",
+   "sabias": "Alguns ursos passam o inverno a dormir numa toca: chama-se hibernação.",
+   "quiz": {
+    "p": "Como se chama o sono do urso no inverno?",
+    "o": [
+     "Migração",
+     "Metamorfose",
+     "Hibernação"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Bear",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Bear\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "macaco": {
+   "nome": "Macaco",
+   "tipo": "modelo",
+   "modelo": "modelos/macaco.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "trepa e salta",
+    "reproducao": "vivíparo",
+    "habitat": "florestas tropicais"
+   },
+   "legenda": "O macaco é um mamífero muito ágil que trepa às árvores com as mãos e os pés.",
+   "sabias": "Os macacos usam ferramentas, como paus para apanhar insetos ou pedras para partir nozes.",
+   "quiz": {
+    "p": "Onde vivem muitos macacos?",
+    "o": [
+     "No Polo Sul",
+     "No fundo do mar",
+     "Nas florestas tropicais"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "monkey",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"monkey\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "babuino": {
+   "nome": "Babuíno",
+   "tipo": "modelo",
+   "modelo": "modelos/babuino.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda com as quatro patas e trepa",
+    "reproducao": "vivíparo",
+    "habitat": "savanas de África"
+   },
+   "legenda": "O babuíno é um macaco de África que passa muito tempo no chão e vive em grandes grupos.",
+   "sabias": "Os babuínos fazem dezenas de sons diferentes para comunicar uns com os outros.",
+   "quiz": {
+    "p": "O babuíno é um tipo de…",
+    "o": [
+     "Macaco",
+     "Urso",
+     "Cão"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Baboon",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Baboon\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "canguru": {
+   "nome": "Canguru",
+   "tipo": "modelo",
+   "modelo": "modelos/canguru.glb",
+   "ficha": {
+    "classe": "Mamífero marsupial",
+    "revestimento": "pelos",
+    "alimentacao": "herbívoro",
+    "locomocao": "salta",
+    "reproducao": "vivíparo (a cria cresce na bolsa da mãe)",
+    "habitat": "Austrália"
+   },
+   "legenda": "O canguru é um marsupial da Austrália: a cria nasce muito pequenina e cresce na bolsa da mãe.",
+   "sabias": "Os cangurus não conseguem andar para trás, só saltam para a frente!",
+   "quiz": {
+    "p": "Onde cresce a cria do canguru?",
+    "o": [
+     "Num ninho",
+     "Dentro de um ovo",
+     "Na bolsa da mãe"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Kangaroo",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Kangaroo\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "coala": {
+   "nome": "Coala",
+   "tipo": "modelo",
+   "modelo": "modelos/coala.glb",
+   "ficha": {
+    "classe": "Mamífero marsupial",
+    "revestimento": "pelos",
+    "alimentacao": "herbívoro (folhas de eucalipto)",
+    "locomocao": "trepa",
+    "reproducao": "vivíparo (a cria cresce na bolsa da mãe)",
+    "habitat": "florestas da Austrália"
+   },
+   "legenda": "O coala é um marsupial da Austrália que passa quase o dia todo nas árvores a comer folhas de eucalipto.",
+   "sabias": "O coala dorme cerca de 20 horas por dia!",
+   "quiz": {
+    "p": "O que come o coala?",
+    "o": [
+     "Folhas de eucalipto",
+     "Peixe",
+     "Insetos"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Koala",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Koala\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "rinoceronte": {
+   "nome": "Rinoceronte",
+   "tipo": "modelo",
+   "modelo": "modelos/rinoceronte.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele grossa",
+    "alimentacao": "herbívoro",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "savanas de África e da Ásia"
+   },
+   "legenda": "O rinoceronte é um mamífero enorme, de pele muito grossa, com um ou dois cornos no focinho.",
+   "sabias": "O corno do rinoceronte é feito do mesmo material que as nossas unhas!",
+   "quiz": {
+    "p": "O corno do rinoceronte é feito do mesmo material que…",
+    "o": [
+     "Os nossos dentes",
+     "As nossas unhas",
+     "Os nossos ossos"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Rhino",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Rhino\" by Tom VanAntwerp, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "antilope": {
+   "nome": "Antílope",
+   "tipo": "modelo",
+   "modelo": "modelos/antilope.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívoro",
+    "locomocao": "corre e salta",
+    "reproducao": "vivíparo",
+    "habitat": "savanas de África"
+   },
+   "legenda": "O antílope é um mamífero elegante e muito veloz, com cornos, que vive nas savanas.",
+   "sabias": "Alguns antílopes correm a mais de 80 quilómetros por hora para fugir dos leões.",
+   "quiz": {
+    "p": "O que faz o antílope para fugir dos predadores?",
+    "o": [
+     "Esconde-se numa concha",
+     "Voa",
+     "Corre muito depressa"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Antelope",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Antelope\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "gato-bravo": {
+   "nome": "Gato-bravo",
+   "tipo": "modelo",
+   "modelo": "modelos/gato-bravo.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "carnívoro",
+    "locomocao": "anda, corre e salta",
+    "reproducao": "vivíparo",
+    "habitat": "desertos e matos"
+   },
+   "legenda": "O gato-bravo é um parente selvagem do gato doméstico. Este vive nos desertos da Arábia.",
+   "sabias": "Em Portugal também existe gato-bravo, mas é muito raro e está protegido.",
+   "quiz": {
+    "p": "O gato-bravo é…",
+    "o": [
+     "Uma ave",
+     "Selvagem",
+     "Doméstico"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Arabian wildcat",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Arabian wildcat\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "coiote": {
+   "nome": "Coiote",
+   "tipo": "modelo",
+   "modelo": "modelos/coiote.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "pradarias e desertos da América do Norte"
+   },
+   "legenda": "O coiote é um mamífero parecido com um cão, que vive na América do Norte.",
+   "sabias": "Os coiotes uivam para comunicar com a família, sobretudo à noite.",
+   "quiz": {
+    "p": "O coiote é parecido com que animal?",
+    "o": [
+     "Com um gato",
+     "Com um cão",
+     "Com um cavalo"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Coyote",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Coyote\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "guaxinim": {
+   "nome": "Guaxinim",
+   "tipo": "modelo",
+   "modelo": "modelos/guaxinim.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda e trepa",
+    "reproducao": "vivíparo",
+    "habitat": "florestas e cidades da América do Norte"
+   },
+   "legenda": "O guaxinim é um mamífero com uma «máscara» preta à volta dos olhos e a cauda às riscas.",
+   "sabias": "O guaxinim parece lavar a comida na água: usa as patas para a sentir melhor.",
+   "quiz": {
+    "p": "O que tem o guaxinim à volta dos olhos?",
+    "o": [
+     "Penas",
+     "Uma «máscara» preta",
+     "Escamas"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Raccoon",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Raccoon\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "texugo": {
+   "nome": "Texugo",
+   "tipo": "modelo",
+   "modelo": "modelos/texugo.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda e escava",
+    "reproducao": "vivíparo",
+    "habitat": "bosques e campos"
+   },
+   "legenda": "O texugo é um mamífero com riscas brancas e pretas na cara, que escava tocas enormes.",
+   "sabias": "O texugo também vive em Portugal, mas é difícil de ver porque sai sobretudo à noite.",
+   "quiz": {
+    "p": "O que faz o texugo com as patas fortes?",
+    "o": [
+     "Voa",
+     "Escava tocas",
+     "Nada no mar"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Badger",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Badger\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "doninha-fedorenta": {
+   "nome": "Doninha-fedorenta",
+   "tipo": "modelo",
+   "modelo": "modelos/doninha-fedorenta.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos às riscas",
+    "alimentacao": "omnívora",
+    "locomocao": "anda",
+    "reproducao": "vivípara",
+    "habitat": "bosques e campos da América"
+   },
+   "legenda": "A doninha-fedorenta é um mamífero preto e branco da América que se defende com um cheiro muito forte.",
+   "sabias": "Antes de lançar o cheiro, a doninha-fedorenta avisa: bate com as patas no chão e levanta a cauda.",
+   "quiz": {
+    "p": "Como se defende a doninha-fedorenta?",
+    "o": [
+     "Lança um cheiro muito forte",
+     "Muda de cor",
+     "Morde com veneno"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Skunk",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Skunk\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "porco-espinho": {
+   "nome": "Porco-espinho",
+   "tipo": "modelo",
+   "modelo": "modelos/porco-espinho.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos e espinhos",
+    "alimentacao": "herbívoro",
+    "locomocao": "anda e trepa",
+    "reproducao": "vivíparo",
+    "habitat": "florestas e matos"
+   },
+   "legenda": "O porco-espinho é um roedor coberto de espinhos que o protegem dos predadores.",
+   "sabias": "Os espinhos são pelos muito duros. Quando um cai, nasce outro no lugar.",
+   "quiz": {
+    "p": "Os espinhos do porco-espinho são…",
+    "o": [
+     "Pelos muito duros",
+     "Penas",
+     "Escamas"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Porcupine",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Porcupine\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "papa-formigas": {
+   "nome": "Papa-formigas",
+   "tipo": "modelo",
+   "modelo": "modelos/papa-formigas.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "insetívoro (formigas e térmitas)",
+    "locomocao": "anda",
+    "reproducao": "vivíparo",
+    "habitat": "florestas e savanas da América do Sul"
+   },
+   "legenda": "O papa-formigas é um mamífero sem dentes, com um focinho muito comprido e uma língua pegajosa.",
+   "sabias": "A língua do papa-formigas pode medir mais de 60 centímetros e apanha milhares de formigas por dia!",
+   "quiz": {
+    "p": "Como apanha o papa-formigas as formigas?",
+    "o": [
+     "Com a língua comprida e pegajosa",
+     "Com os dentes",
+     "Com as asas"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Anteater",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Anteater\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "preguica": {
+   "nome": "Preguiça",
+   "tipo": "modelo",
+   "modelo": "modelos/preguica.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívora (folhas)",
+    "locomocao": "trepa muito devagar",
+    "reproducao": "vivípara",
+    "habitat": "florestas tropicais da América"
+   },
+   "legenda": "A preguiça é um mamífero muito lento que passa quase a vida toda pendurada nas árvores.",
+   "sabias": "A preguiça mexe-se tão devagar que até lhe crescem algas no pelo, que o deixam esverdeado!",
+   "quiz": {
+    "p": "Como se move a preguiça?",
+    "o": [
+     "Muito devagar",
+     "A saltar",
+     "Muito depressa"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Sloth",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Sloth\" by marioba, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "capivara": {
+   "nome": "Capivara",
+   "tipo": "modelo",
+   "modelo": "modelos/capivara.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "herbívora",
+    "locomocao": "anda e nada",
+    "reproducao": "vivípara",
+    "habitat": "rios e lagos da América do Sul"
+   },
+   "legenda": "A capivara é o maior roedor do mundo e vive perto da água, na América do Sul.",
+   "sabias": "A capivara é tão calma que outros animais, como as aves, se põem em cima dela a descansar.",
+   "quiz": {
+    "p": "A capivara é o maior… do mundo.",
+    "o": [
+     "Peixe",
+     "Pássaro",
+     "Roedor"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Capybara",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Capybara\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "hamster": {
+   "nome": "Hamster",
+   "tipo": "modelo",
+   "modelo": "modelos/hamster.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos",
+    "alimentacao": "omnívoro (sobretudo sementes)",
+    "locomocao": "anda e corre",
+    "reproducao": "vivíparo",
+    "habitat": "casas (animal de estimação)"
+   },
+   "legenda": "O hamster é um pequeno roedor, muitas vezes animal de estimação.",
+   "sabias": "O hamster guarda a comida nas bochechas, que esticam como bolsos!",
+   "quiz": {
+    "p": "Onde guarda o hamster a comida?",
+    "o": [
+     "Na cauda",
+     "Nas bochechas",
+     "Nas patas"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Hamster",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Hamster\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "baleia": {
+   "nome": "Baleia",
+   "tipo": "modelo",
+   "modelo": "modelos/baleia.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele lisa",
+    "alimentacao": "carnívora (pequenos animais do mar)",
+    "locomocao": "nada",
+    "reproducao": "vivípara",
+    "habitat": "oceanos"
+   },
+   "legenda": "A baleia vive no mar, mas é um mamífero: respira ar e as crias mamam leite.",
+   "sabias": "A baleia-azul é o maior animal que alguma vez existiu, maior até do que os dinossauros!",
+   "quiz": {
+    "p": "A baleia respira…",
+    "o": [
+     "Não respira",
+     "Debaixo de água, com guelras",
+     "Ar, à superfície da água"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Whale",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Whale\" by sirkitree, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "foca": {
+   "nome": "Foca",
+   "tipo": "modelo",
+   "modelo": "modelos/foca.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pelos curtos",
+    "alimentacao": "carnívora (peixe)",
+    "locomocao": "nada e rasteja",
+    "reproducao": "vivípara",
+    "habitat": "mares frios"
+   },
+   "legenda": "A foca é um mamífero que nada muito bem e descansa nas rochas e no gelo.",
+   "sabias": "Por baixo da pele, a foca tem uma camada grossa de gordura que a protege do frio.",
+   "quiz": {
+    "p": "O que protege a foca do frio?",
+    "o": [
+     "Uma camada de gordura",
+     "Penas",
+     "Uma carapaça"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Seal",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Seal\" by jeremy, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "morsa": {
+   "nome": "Morsa",
+   "tipo": "modelo",
+   "modelo": "modelos/morsa.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele grossa",
+    "alimentacao": "carnívora (moluscos)",
+    "locomocao": "nada e rasteja",
+    "reproducao": "vivípara",
+    "habitat": "Ártico"
+   },
+   "legenda": "A morsa é um mamífero do Ártico, com dois dentes enormes chamados presas.",
+   "sabias": "A morsa usa as presas para se agarrar ao gelo quando sai da água.",
+   "quiz": {
+    "p": "Como se chamam os dentes grandes da morsa?",
+    "o": [
+     "Presas",
+     "Bicos",
+     "Garras"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Walrus",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Walrus\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "manatim": {
+   "nome": "Manatim",
+   "tipo": "modelo",
+   "modelo": "modelos/manatim.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele grossa",
+    "alimentacao": "herbívoro (plantas aquáticas)",
+    "locomocao": "nada devagar",
+    "reproducao": "vivíparo",
+    "habitat": "rios e mares quentes"
+   },
+   "legenda": "O manatim é um mamífero aquático calmo e lento que come plantas: chamam-lhe «vaca-marinha».",
+   "sabias": "O manatim pode comer, num dia, uma quantidade de plantas igual a um décimo do seu peso.",
+   "quiz": {
+    "p": "O que come o manatim?",
+    "o": [
+     "Insetos",
+     "Plantas aquáticas",
+     "Peixes grandes"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Manatee",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Manatee\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "narval": {
+   "nome": "Narval",
+   "tipo": "modelo",
+   "modelo": "modelos/narval.glb",
+   "ficha": {
+    "classe": "Mamífero",
+    "revestimento": "pele lisa",
+    "alimentacao": "carnívoro (peixes)",
+    "locomocao": "nada",
+    "reproducao": "vivíparo",
+    "habitat": "Ártico"
+   },
+   "legenda": "O narval é um mamífero marinho do Ártico com um dente comprido em espiral, como um unicórnio.",
+   "sabias": "O «corno» do narval é, na verdade, um dente que pode medir mais de dois metros!",
+   "quiz": {
+    "p": "O «corno» do narval é…",
+    "o": [
+     "Uma barbatana",
+     "Um osso do nariz",
+     "Um dente"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Narwhal",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Narwhal\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "pato": {
+   "nome": "Pato",
+   "tipo": "modelo",
+   "modelo": "modelos/pato.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda, nada e voa",
+    "reproducao": "ovíparo",
+    "habitat": "lagos, rios e quintas"
+   },
+   "legenda": "O pato é uma ave que nada muito bem graças às patas com membranas, como barbatanas.",
+   "sabias": "As penas do pato têm uma espécie de óleo que não deixa a água entrar: ele nunca fica encharcado.",
+   "quiz": {
+    "p": "O que ajuda o pato a nadar?",
+    "o": [
+     "As garras",
+     "O bico comprido",
+     "As patas com membranas"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Duck",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Duck\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "papagaio": {
+   "nome": "Papagaio",
+   "tipo": "modelo",
+   "modelo": "modelos/papagaio.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "herbívoro (frutos e sementes)",
+    "locomocao": "voa e trepa",
+    "reproducao": "ovíparo",
+    "habitat": "florestas tropicais"
+   },
+   "legenda": "O papagaio é uma ave colorida, de bico curvo e forte, que consegue imitar sons.",
+   "sabias": "Alguns papagaios aprendem dezenas de palavras e conseguem repeti-las!",
+   "quiz": {
+    "p": "O que consegue fazer o papagaio?",
+    "o": [
+     "Mudar de pele",
+     "Respirar debaixo de água",
+     "Imitar sons e palavras"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Parrot",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Parrot\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "arara": {
+   "nome": "Arara",
+   "tipo": "modelo",
+   "modelo": "modelos/arara.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "herbívora (frutos e sementes)",
+    "locomocao": "voa e trepa",
+    "reproducao": "ovípara",
+    "habitat": "florestas tropicais da América"
+   },
+   "legenda": "A arara é uma ave grande e muito colorida das florestas da América do Sul.",
+   "sabias": "O bico da arara é tão forte que consegue partir a casca dura das nozes.",
+   "quiz": {
+    "p": "Onde vivem as araras?",
+    "o": [
+     "No gelo",
+     "Nas florestas tropicais",
+     "No deserto"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Macaw",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Macaw\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "avestruz": {
+   "nome": "Avestruz",
+   "tipo": "modelo",
+   "modelo": "modelos/avestruz.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "omnívora",
+    "locomocao": "corre (não voa)",
+    "reproducao": "ovípara",
+    "habitat": "savanas e desertos de África"
+   },
+   "legenda": "A avestruz é a maior ave do mundo. Não voa, mas corre muito depressa.",
+   "sabias": "O ovo da avestruz é o maior ovo de ave: pesa tanto como cerca de 24 ovos de galinha!",
+   "quiz": {
+    "p": "A avestruz…",
+    "o": [
+     "Voa muito alto",
+     "Não voa, mas corre muito depressa",
+     "Vive no mar"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Ostrich",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Ostrich\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "emu": {
+   "nome": "Emu",
+   "tipo": "modelo",
+   "modelo": "modelos/emu.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "omnívoro",
+    "locomocao": "corre (não voa)",
+    "reproducao": "ovíparo",
+    "habitat": "Austrália"
+   },
+   "legenda": "O emu é uma ave grande da Austrália que não voa, mas corre muito.",
+   "sabias": "No emu, é o pai que choca os ovos e cuida das crias!",
+   "quiz": {
+    "p": "Quem choca os ovos do emu?",
+    "o": [
+     "O pai",
+     "A mãe",
+     "Ninguém"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Emu",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Emu\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "abutre": {
+   "nome": "Abutre",
+   "tipo": "modelo",
+   "modelo": "modelos/abutre.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "necrófago (come animais mortos)",
+    "locomocao": "voa e plana",
+    "reproducao": "ovíparo",
+    "habitat": "campos e montanhas"
+   },
+   "legenda": "O abutre é uma ave que come animais mortos e, assim, ajuda a limpar a natureza.",
+   "sabias": "O abutre consegue planar durante horas quase sem bater as asas, aproveitando o ar quente.",
+   "quiz": {
+    "p": "Como ajuda o abutre a natureza?",
+    "o": [
+     "Come animais mortos e limpa o ambiente",
+     "Constrói diques",
+     "Poliniza as flores"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Turkey vulture",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Turkey vulture\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "passaro": {
+   "nome": "Passarinho",
+   "tipo": "modelo",
+   "modelo": "modelos/passaro.glb",
+   "ficha": {
+    "classe": "Ave",
+    "revestimento": "penas",
+    "alimentacao": "depende da espécie (sementes ou insetos)",
+    "locomocao": "voa",
+    "reproducao": "ovíparo",
+    "habitat": "jardins, campos e florestas"
+   },
+   "legenda": "Os passarinhos são aves pequenas que voam, fazem ninhos e cantam.",
+   "sabias": "Os pássaros têm ossos ocos e leves: isso ajuda-os a voar.",
+   "quiz": {
+    "p": "O que ajuda os pássaros a voar?",
+    "o": [
+     "Ossos leves e penas",
+     "Barbatanas",
+     "Pelos grossos"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Bird",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Bird\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "lagarto": {
+   "nome": "Lagarto",
+   "tipo": "modelo",
+   "modelo": "modelos/lagarto.glb",
+   "ficha": {
+    "classe": "Réptil",
+    "revestimento": "escamas",
+    "alimentacao": "insetívoro",
+    "locomocao": "rasteja e corre",
+    "reproducao": "ovíparo",
+    "habitat": "zonas quentes e secas"
+   },
+   "legenda": "O lagarto é um réptil de pele com escamas que gosta de se aquecer ao sol.",
+   "sabias": "Alguns lagartos conseguem largar a cauda para fugir de um predador, e depois volta a crescer!",
+   "quiz": {
+    "p": "Porque é que o lagarto se põe ao sol?",
+    "o": [
+     "Para aquecer o corpo",
+     "Para beber água",
+     "Para dormir"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Salamander",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Salamander\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "salamandra": {
+   "nome": "Salamandra",
+   "tipo": "modelo",
+   "modelo": "modelos/salamandra.glb",
+   "ficha": {
+    "classe": "Anfíbio",
+    "revestimento": "pele nua e húmida",
+    "alimentacao": "carnívora (insetos e minhocas)",
+    "locomocao": "anda e nada",
+    "reproducao": "ovípara",
+    "habitat": "bosques húmidos e ribeiros"
+   },
+   "legenda": "A salamandra é um anfíbio: precisa de humidade e passa parte da vida na água.",
+   "sabias": "Em Portugal vive a salamandra-de-pintas-amarelas, que sai sobretudo em noites de chuva.",
+   "quiz": {
+    "p": "A salamandra é um…",
+    "o": [
+     "Réptil",
+     "Mamífero",
+     "Anfíbio"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Lizard",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Lizard\" by madtrollstudio, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "formiga": {
+   "nome": "Formiga",
+   "tipo": "modelo",
+   "modelo": "modelos/formiga.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "omnívora",
+    "locomocao": "anda",
+    "reproducao": "ovípara",
+    "habitat": "formigueiros"
+   },
+   "legenda": "A formiga é um inseto que vive em grandes grupos, nos formigueiros, onde cada uma tem a sua tarefa.",
+   "sabias": "Uma formiga consegue levantar objetos muito mais pesados do que ela própria!",
+   "quiz": {
+    "p": "Onde vivem as formigas?",
+    "o": [
+     "Em formigueiros",
+     "Em ninhos de árvore",
+     "Em colmeias"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Ant",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Ant\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "libelula": {
+   "nome": "Libélula",
+   "tipo": "modelo",
+   "modelo": "modelos/libelula.glb",
+   "ficha": {
+    "classe": "Inseto",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "carnívora (outros insetos)",
+    "locomocao": "voa",
+    "reproducao": "ovípara",
+    "habitat": "perto de lagos e ribeiros"
+   },
+   "legenda": "A libélula é um inseto de quatro asas transparentes que voa perto da água.",
+   "sabias": "A libélula consegue voar para a frente, para trás e até ficar parada no ar, como um helicóptero!",
+   "quiz": {
+    "p": "Quantas asas tem a libélula?",
+    "o": [
+     "Duas",
+     "Quatro",
+     "Oito"
+    ],
+    "c": 1
+   },
+   "fonte": {
+    "titulo": "Dragonfly",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Dragonfly\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "caranguejo": {
+   "nome": "Caranguejo",
+   "tipo": "modelo",
+   "modelo": "modelos/caranguejo.glb",
+   "ficha": {
+    "classe": "Crustáceo",
+    "revestimento": "carapaça",
+    "alimentacao": "omnívoro",
+    "locomocao": "anda de lado",
+    "reproducao": "ovíparo",
+    "habitat": "praias e mar"
+   },
+   "legenda": "O caranguejo é um crustáceo com uma carapaça dura e duas pinças.",
+   "sabias": "O caranguejo anda de lado porque as patas dobram melhor para os lados.",
+   "quiz": {
+    "p": "Como anda o caranguejo?",
+    "o": [
+     "A voar",
+     "Aos saltos",
+     "De lado"
+    ],
+    "c": 2
+   },
+   "fonte": {
+    "titulo": "Crab",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Crab\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "escorpiao": {
+   "nome": "Escorpião",
+   "tipo": "modelo",
+   "modelo": "modelos/escorpiao.glb",
+   "ficha": {
+    "classe": "Aracnídeo",
+    "revestimento": "esqueleto externo",
+    "alimentacao": "carnívoro (insetos)",
+    "locomocao": "anda",
+    "reproducao": "vivíparo",
+    "habitat": "zonas secas e quentes"
+   },
+   "legenda": "O escorpião é um aracnídeo, como a aranha: tem oito patas, duas pinças e um ferrão na cauda.",
+   "sabias": "A mãe escorpião transporta as crias às costas durante as primeiras semanas.",
+   "quiz": {
+    "p": "O escorpião é parente de que animal?",
+    "o": [
+     "Da aranha",
+     "Da abelha",
+     "Do caranguejo"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Scorpion",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Scorpion\" by jeremy, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "alforreca": {
+   "nome": "Alforreca",
+   "tipo": "modelo",
+   "modelo": "modelos/alforreca.glb",
+   "ficha": {
+    "classe": "Cnidário",
+    "revestimento": "corpo mole e gelatinoso",
+    "alimentacao": "carnívora (pequenos animais do mar)",
+    "locomocao": "nada e flutua",
+    "reproducao": "ovípara",
+    "habitat": "mar"
+   },
+   "legenda": "A alforreca, ou medusa, é um animal do mar com o corpo mole e quase transparente.",
+   "sabias": "A alforreca não tem cérebro nem coração, e o corpo é quase todo feito de água!",
+   "quiz": {
+    "p": "O corpo da alforreca é quase todo feito de…",
+    "o": [
+     "Água",
+     "Pelos",
+     "Osso"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Jellyfish",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Jellyfish\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  "estrela-do-mar": {
+   "nome": "Estrela-do-mar",
+   "tipo": "modelo",
+   "modelo": "modelos/estrela-do-mar.glb",
+   "ficha": {
+    "classe": "Equinoderme",
+    "revestimento": "pele áspera com pequenos espinhos",
+    "alimentacao": "carnívora (mexilhões e outros moluscos)",
+    "locomocao": "rasteja devagar",
+    "reproducao": "ovípara",
+    "habitat": "fundo do mar e rochas"
+   },
+   "legenda": "A estrela-do-mar é um animal marinho com cinco braços, que se desloca devagar pelo fundo do mar.",
+   "sabias": "Se perder um braço, a estrela-do-mar consegue fazer crescer outro novo!",
+   "quiz": {
+    "p": "O que acontece se a estrela-do-mar perder um braço?",
+    "o": [
+     "Cresce-lhe um novo",
+     "Deixa de andar",
+     "Fica com quatro para sempre"
+    ],
+    "c": 0
+   },
+   "fonte": {
+    "titulo": "Starfish",
+    "licenca": "CC-BY 3.0",
+    "pagina": "https://poly.pizza (pacote «Animals (molochdadev)»)",
+    "atribuicao": "\"Starfish\" by Poly by Google, Poly Pizza (pacote «Animals (molochdadev)»). Licence at https://creativecommons.org/licenses/by/3.0"
+   }
+  }
+ },
+ "creditos": [
+  "Modelos 3D de Poly Pizza (poly.pizza). Cada modelo mantém a licença original:",
+  "vaca.glb — \"Cow\" by Quaternius, https://poly.pizza/m/5XSc2Fka3F · CC0",
+  "gato.glb — \"Cat\" by Poly by Google, https://poly.pizza/m/6dM1J6f6pm9 · CC-BY 3.0",
+  "leao.glb — \"Lion\" by Poly by Google, https://poly.pizza/m/daMBBUnd9c9 · CC-BY 3.0",
+  "golfinho.glb — \"Dolphin\" by Quaternius, https://poly.pizza/m/3LzFgI3GLO · CC0",
+  "morcego.glb — \"Bat\" by Poly by Google, https://poly.pizza/m/5_XBqyrOY7x · CC-BY 3.0",
+  "galinha.glb — \"chicken\" by Maf'j Alvarez, https://poly.pizza/m/87XZ2kDlAhh · CC-BY 3.0",
+  "pinguim.glb — \"Penguin\" by Poly by Google, https://poly.pizza/m/fBXvsC6pe_V · CC-BY 3.0",
+  "peixe.glb — \"Fish\" by Quaternius, https://poly.pizza/m/BEcU9rjiAq · CC0",
+  "ra.glb — \"Frog\" by jeremy, https://poly.pizza/m/07-wJ9bkzul · CC-BY 3.0",
+  "abelha.glb — \"Bee\" by Quaternius, https://poly.pizza/m/HvfIku26CK · CC0",
+  "borboleta.glb — \"Butterfly\" by Poly by Google, https://poly.pizza/m/2ZwYwkTVnfG · CC-BY 3.0",
+  "joaninha.glb — \"Ladybug\" by jeremy, https://poly.pizza/m/0oADEnspgZu · CC-BY 3.0",
+  "caracol.glb — \"Snail\" by Poly by Google, https://poly.pizza/m/aZ_cT-AIu2y · CC-BY 3.0",
+  "aranha.glb — \"Spider\" by jeremy, https://poly.pizza/m/7ky8XvFh9Wf · CC-BY 3.0",
+  "polvo.glb — \"Octopus\" by jeremy, https://poly.pizza/m/6KQsV8qo5E0 · CC-BY 3.0",
+  "coelho.glb — \"Rabbit\" by Poly by Google, https://poly.pizza/m/9OBTRVYUSmt · CC-BY 3.0",
+  "cobra.glb — \"Cobra\" by Poly by Google, https://poly.pizza/m/f33vLGWNTV_ · CC-BY 3.0",
+  "tartaruga.glb — \"Turtle\" by jeremy, https://poly.pizza/m/0Sylqo1dCfu · CC-BY 3.0",
+  "Os modelos foram comprimidos para a internet das escolas.",
+  "Textos escritos para o 3.º ano por Prof. Marco Couto · Bots & Kids.",
+  "cavalo.glb — \"Horse\" by Quaternius · Poly Pizza, pacote «Farm Animal Pack» · CC0",
+  "porco.glb — \"Pig\" by Quaternius · Poly Pizza, pacote «Farm Animal Pack» · CC0",
+  "ovelha.glb — \"Sheep\" by Quaternius · Poly Pizza, pacote «Farm Animal Pack» · CC0",
+  "lama.glb — \"Llama\" by Quaternius · Poly Pizza, pacote «Farm Animal Pack» · CC0",
+  "cao.glb — \"Pug\" by Quaternius · Poly Pizza, pacote «Farm Animal Pack» · CC0",
+  "cabra.glb — \"Goat\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "zebra.glb — \"Zebra\" by Quaternius · Poly Pizza, pacote «Farm Animal Pack» · CC0",
+  "lobo.glb — \"Wolf\" by Quaternius · Poly Pizza, pacote «Animals (molochdadev)» · CC0",
+  "raposa.glb — \"Fox\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "tigre.glb — \"Tiger\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "elefante.glb — \"Elephant\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "girafa.glb — \"Giraffe\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "urso.glb — \"Bear\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "macaco.glb — \"monkey\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "babuino.glb — \"Baboon\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "canguru.glb — \"Kangaroo\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "coala.glb — \"Koala\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "rinoceronte.glb — \"Rhino\" by Tom VanAntwerp · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "antilope.glb — \"Antelope\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "gato-bravo.glb — \"Arabian wildcat\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "coiote.glb — \"Coyote\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "guaxinim.glb — \"Raccoon\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "texugo.glb — \"Badger\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "doninha-fedorenta.glb — \"Skunk\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "porco-espinho.glb — \"Porcupine\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "papa-formigas.glb — \"Anteater\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "preguica.glb — \"Sloth\" by marioba · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "capivara.glb — \"Capybara\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "hamster.glb — \"Hamster\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "baleia.glb — \"Whale\" by sirkitree · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "foca.glb — \"Seal\" by jeremy · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "morsa.glb — \"Walrus\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "manatim.glb — \"Manatee\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "narval.glb — \"Narwhal\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "pato.glb — \"Duck\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "papagaio.glb — \"Parrot\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "arara.glb — \"Macaw\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "avestruz.glb — \"Ostrich\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "emu.glb — \"Emu\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "abutre.glb — \"Turkey vulture\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "passaro.glb — \"Bird\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "lagarto.glb — \"Salamander\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "salamandra.glb — \"Lizard\" by madtrollstudio · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "formiga.glb — \"Ant\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "libelula.glb — \"Dragonfly\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "caranguejo.glb — \"Crab\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "escorpiao.glb — \"Scorpion\" by jeremy · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "alforreca.glb — \"Jellyfish\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0",
+  "estrela-do-mar.glb — \"Starfish\" by Poly by Google · Poly Pizza, pacote «Animals (molochdadev)» · CC-BY 3.0"
+ ],
+ "normalizar_tamanho": true,
+ "medalha": {
+  "nome": "Rei da Selva",
+  "icone": "🦁",
+  "cor": "#e8792b"
+ },
+ "missoes": [
+  {
+   "id": "mamiferos",
+   "t": "ver",
+   "itens": [
+    "vaca",
+    "gato",
+    "coelho",
+    "leao",
+    "golfinho",
+    "morcego"
+   ],
+   "texto": "Conhece a vaca, o gato, o coelho, o leão, o golfinho e o morcego"
+  },
+  {
+   "id": "selvagens",
+   "t": "ver",
+   "itens": [
+    "leao",
+    "morcego",
+    "zebra",
+    "lobo",
+    "raposa",
+    "tigre",
+    "elefante",
+    "girafa",
+    "urso",
+    "macaco",
+    "babuino",
+    "canguru",
+    "coala",
+    "rinoceronte",
+    "antilope",
+    "gato-bravo",
+    "coiote",
+    "guaxinim",
+    "texugo",
+    "doninha-fedorenta",
+    "porco-espinho",
+    "papa-formigas",
+    "preguica",
+    "capivara"
+   ],
+   "n": 10,
+   "texto": "Conhece 10 mamíferos selvagens"
+  },
+  {
+   "id": "mar",
+   "t": "ver",
+   "itens": [
+    "golfinho",
+    "baleia",
+    "foca",
+    "morsa",
+    "manatim",
+    "narval"
+   ],
+   "texto": "Conhece todos os mamíferos do mar"
+  },
+  {
+   "id": "anfibio",
+   "t": "achar",
+   "texto": "Encontra o anfíbio",
+   "pergunta": "Qual destes animais é um anfíbio?",
+   "certo": [
+    "ra"
+   ],
+   "opcoes": [
+    "cobra",
+    "ra",
+    "tartaruga",
+    "peixe",
+    "galinha",
+    "pinguim"
+   ]
+  },
+  {
+   "id": "mamifero-voa",
+   "t": "achar",
+   "texto": "Encontra o mamífero que voa",
+   "pergunta": "Qual é o mamífero que consegue voar?",
+   "certo": [
+    "morcego"
+   ],
+   "opcoes": [
+    "galinha",
+    "morcego",
+    "abelha",
+    "borboleta",
+    "pinguim",
+    "coelho"
+   ]
+  },
+  {
+   "id": "marsupial",
+   "t": "achar",
+   "texto": "Encontra o marsupial",
+   "pergunta": "Qual destes animais é um marsupial (a cria cresce numa bolsa da mãe)?",
+   "certo": [
+    "canguru",
+    "coala"
+   ],
+   "opcoes": [
+    "urso",
+    "canguru",
+    "lobo",
+    "cabra",
+    "zebra",
+    "tigre"
+   ]
+  },
+  {
+   "id": "ave-corre",
+   "t": "achar",
+   "texto": "Encontra a ave que corre",
+   "pergunta": "Que ave não voa, mas corre muito depressa?",
+   "certo": [
+    "avestruz",
+    "emu"
+   ],
+   "opcoes": [
+    "papagaio",
+    "pato",
+    "avestruz",
+    "arara",
+    "passaro",
+    "galinha"
+   ]
+  },
+  {
+   "id": "sem-esqueleto",
+   "t": "ver",
+   "itens": [
+    "abelha",
+    "borboleta",
+    "joaninha",
+    "caracol",
+    "aranha",
+    "polvo"
+   ],
+   "n": 4,
+   "texto": "Conhece 4 animais sem esqueleto interno"
+  },
+  {
+   "id": "desafios",
+   "t": "quiz",
+   "n": 10,
+   "texto": "Acerta em 10 desafios dos Animais"
+  }
+ ]
+}

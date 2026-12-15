@@ -1,0 +1,33 @@
+{
+ "versao": 1,
+ "pacotes": [
+  {
+   "id": "sistema-solar",
+   "titulo": "Sistema Solar",
+   "descricao": "O Sol, os planetas, a Lua, Plutão e as naves que exploram o espaço.",
+   "cor": "#17323F",
+   "icone": "🪐"
+  },
+  {
+   "id": "animais",
+   "titulo": "Animais",
+   "descricao": "Mais de 60 animais da quinta, da selva, do mar e do ar. Descobre como se classificam e ganha a medalha!",
+   "cor": "#e8792b",
+   "icone": "🐾"
+  },
+  {
+   "id": "ciclo-da-agua",
+   "titulo": "Ciclo da Água",
+   "descricao": "Roda o cubo e segue a viagem da água: do mar para as nuvens, das nuvens para a terra e de volta ao mar.",
+   "cor": "#2f8fd6",
+   "icone": "💧"
+  },
+  {
+   "id": "reciclagem",
+   "titulo": "Reciclagem",
+   "descricao": "Os ecopontos e o que vai para cada um. Jogo: roda o cubo até ao ecoponto certo!",
+   "cor": "#2fa64a",
+   "icone": "♻️"
+  }
+ ]
+}
