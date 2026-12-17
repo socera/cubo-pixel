@@ -5,7 +5,7 @@
  "descricao": "Roda o cubo e segue a viagem da água. Há história, jogos em que respondes com as faces do cubo, jogos de inclinar, experiências e uma missão para fazer em casa.",
  "cor": "#2f8fd6",
  "icone": "💧",
- "notas_peso": "As 6 cenas animadas: cerca de 0,4 MB. Os jogos são só código.",
+ "notas_peso": "As 6 cenas animadas: cerca de 0,4 MB. As 12 fotos: cerca de 0,43 MB (só se descarregam quando se abre a galeria). Os jogos são só código.",
  "conjuntos": [
   {
    "id": "A",
@@ -39,6 +39,38 @@
     "estados"
    ],
    "instrucao": "A Gota Pixel conta a sua viagem. Roda o cubo pela ordem das faces e carrega em 🔊 Ouvir."
+  },
+  {
+   "id": "F1",
+   "secao": "Ver e explorar",
+   "icone": "☁️",
+   "titulo": "Nuvens e tempo (fotos)",
+   "modo": "sequencia",
+   "faces": [
+    "foto_cumulo",
+    "foto_estrato",
+    "foto_cirro",
+    "foto_nevoeiro",
+    "foto_orvalho",
+    "foto_geada"
+   ],
+   "instrucao": "Fotos verdadeiras de nuvens, nevoeiro, orvalho e geada. Roda o cubo para ver cada uma."
+  },
+  {
+   "id": "F2",
+   "secao": "Ver e explorar",
+   "icone": "📷",
+   "titulo": "A água à nossa volta (fotos)",
+   "modo": "sequencia",
+   "faces": [
+    "foto_neve",
+    "foto_granizo",
+    "foto_glaciar",
+    "foto_rio",
+    "foto_lago",
+    "foto_fonte"
+   ],
+   "instrucao": "Neve, granizo, um glaciar, o rio Douro, uma lagoa e um chafariz. Roda o cubo para ver cada foto."
   },
   {
    "id": "Q1",
@@ -695,6 +727,222 @@
     "c": 0
    },
    "historia": "Já fui líquida no mar, gasosa no ar e sólida quando caí como neve. E amanhã? Vou começar a viagem outra vez: é um ciclo!"
+  },
+  "foto_cumulo": {
+   "nome": "Cúmulos",
+   "tipo": "foto",
+   "foto": "fotos/cumulo.jpg",
+   "legenda": "Nuvens brancas e fofas, como algodão. Aparecem nos dias de bom tempo.",
+   "sabias": "Os cúmulos podem crescer muito e transformar-se em nuvens de trovoada!",
+   "quiz": {
+    "p": "Como são os cúmulos?",
+    "o": [
+     "Brancos e fofos",
+     "Finos como fios",
+     "Rasteiros, junto ao chão"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Glg · CC BY-SA 2.0 de · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Cumulus_cloud_above_Lechtaler_Alps_at_tannheim%2C_Austria.jpg"
+  },
+  "foto_estrato": {
+   "nome": "Estratos",
+   "tipo": "foto",
+   "foto": "fotos/estrato.jpg",
+   "legenda": "Uma camada de nuvens cinzentas e baixas que tapa o céu todo, como um cobertor.",
+   "sabias": "Quando o estrato toca no chão, chamamos-lhe nevoeiro.",
+   "quiz": {
+    "p": "Como são os estratos?",
+    "o": [
+     "Uma camada cinzenta que tapa o céu",
+     "Nuvens em forma de torre",
+     "Bolas de gelo"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: PiccoloNamek · CC BY-SA 3.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Stratus-Opacus-Uniformis.jpg"
+  },
+  "foto_cirro": {
+   "nome": "Cirros",
+   "tipo": "foto",
+   "foto": "fotos/cirro.jpg",
+   "legenda": "Nuvens muito altas e finas, parecidas com fios ou penas. São feitas de cristais de gelo.",
+   "sabias": "Os cirros estão tão altos que lá em cima faz sempre muito frio.",
+   "quiz": {
+    "p": "De que são feitos os cirros?",
+    "o": [
+     "Cristais de gelo",
+     "Fumo",
+     "Areia"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Ximonic (Simo Räsänen) · CC BY-SA 3.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Cirrus_front_over_Austnesfjorden,_Austvågøya,_Lofoten,_Norway,_2015_April.jpg"
+  },
+  "foto_nevoeiro": {
+   "nome": "Nevoeiro",
+   "tipo": "foto",
+   "foto": "fotos/nevoeiro.jpg",
+   "legenda": "Uma nuvem junto ao chão! São gotinhas de água tão pequenas que ficam a flutuar no ar.",
+   "sabias": "Há muito nevoeiro de manhã, nos vales e perto dos rios, porque o ar está frio e húmido.",
+   "quiz": {
+    "p": "O que é o nevoeiro?",
+    "o": [
+     "Uma nuvem junto ao chão",
+     "Fumo de uma fogueira",
+     "Neve a derreter"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Александр Байдуков · CC BY-SA 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg"
+  },
+  "foto_orvalho": {
+   "nome": "Orvalho",
+   "tipo": "foto",
+   "foto": "fotos/orvalho.jpg",
+   "legenda": "Gotinhas que aparecem de manhã na relva e nas folhas. O vapor do ar arrefece durante a noite e forma gotas.",
+   "sabias": "O orvalho forma-se por condensação, como as gotas por fora de um copo com gelo.",
+   "quiz": {
+    "p": "Como se forma o orvalho?",
+    "o": [
+     "O vapor do ar arrefece de noite",
+     "Alguém regou a relva",
+     "Choveu dentro da terra"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Massimo Brizzi · CC BY-SA 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Dew_drops_on_blade_of_grass_in_the_morning.jpg"
+  },
+  "foto_geada": {
+   "nome": "Geada",
+   "tipo": "foto",
+   "foto": "fotos/geada.jpg",
+   "legenda": "Nas noites muito frias, o vapor do ar transforma-se logo em gelo e cobre as folhas e a relva de branco.",
+   "sabias": "A geada parece açúcar em pó em cima das plantas!",
+   "quiz": {
+    "p": "Quando se forma a geada?",
+    "o": [
+     "Nas noites muito frias",
+     "Nos dias de muito calor",
+     "Quando há trovoada"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Sally V · CC BY-SA 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Autumn_leaves_with_hoarfrost.jpg"
+  },
+  "foto_neve": {
+   "nome": "Neve",
+   "tipo": "foto",
+   "foto": "fotos/neve.jpg",
+   "legenda": "Flocos de gelo que caem das nuvens quando está muito frio. É precipitação no estado sólido.",
+   "sabias": "Cada floco de neve tem 6 pontas e não há dois iguais!",
+   "quiz": {
+    "p": "A neve é água em que estado?",
+    "o": [
+     "Sólido",
+     "Líquido",
+     "Gasoso"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg"
+  },
+  "foto_granizo": {
+   "nome": "Granizo",
+   "tipo": "foto",
+   "foto": "fotos/granizo.jpg",
+   "legenda": "Pedrinhas de gelo que caem das nuvens de trovoada. Também é precipitação.",
+   "sabias": "Dentro das nuvens de trovoada, as gotas sobem e descem e vão ganhando camadas de gelo.",
+   "quiz": {
+    "p": "O que é o granizo?",
+    "o": [
+     "Pedrinhas de gelo",
+     "Pedras da montanha",
+     "Gotas de chuva quentes"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Nerdybeng (Wikipedia em inglês) · domínio público · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg"
+  },
+  "foto_glaciar": {
+   "nome": "Glaciar",
+   "tipo": "foto",
+   "foto": "fotos/glaciar.jpg",
+   "legenda": "Um enorme rio de gelo que desce muito devagar pela montanha. Guarda muita água doce.",
+   "sabias": "Este é o glaciar de Aletsch, na Suíça. É o maior dos Alpes!",
+   "quiz": {
+    "p": "O que guarda um glaciar?",
+    "o": [
+     "Muita água doce em gelo",
+     "Água salgada do mar",
+     "Vapor de água"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Jo Simon (Flickr) · CC BY 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Aletschgletscher_mit_Pinus_cembra1.jpg"
+  },
+  "foto_rio": {
+   "nome": "Rio Douro",
+   "tipo": "foto",
+   "foto": "fotos/rio.jpg",
+   "legenda": "Os rios levam a água das montanhas até ao mar. O rio Douro atravessa Portugal e chega ao mar no Porto.",
+   "sabias": "O rio Douro nasce em Espanha e tem quase 900 km!",
+   "quiz": {
+    "p": "Para onde levam os rios a água?",
+    "o": [
+     "Até ao mar",
+     "Até às nuvens",
+     "Para dentro dos vulcões"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Turismo En Portugal (Flickr) · CC BY 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vila_Nova_de_Foz_Coa_rio_Douro_%2814282784962%29.jpg"
+  },
+  "foto_lago": {
+   "nome": "Lagoa Comprida",
+   "tipo": "foto",
+   "foto": "fotos/lago.jpg",
+   "legenda": "Uma lagoa na Serra da Estrela, a montanha mais alta de Portugal continental. A água fica guardada entre as montanhas.",
+   "sabias": "No inverno, a água desta lagoa pode ficar gelada!",
+   "quiz": {
+    "p": "Onde fica a Lagoa Comprida?",
+    "o": [
+     "Na Serra da Estrela",
+     "No meio do mar",
+     "No Sol"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Paulo Valdivieso (Flickr) · CC BY-SA 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Lagoa_Comprida%2C_Serra_da_Estrela_%285547857331%29.jpg"
+  },
+  "foto_fonte": {
+   "nome": "Chafariz",
+   "tipo": "foto",
+   "foto": "fotos/fonte.jpg",
+   "legenda": "Antigamente as pessoas iam buscar água aos chafarizes. A água vinha de nascentes, debaixo da terra.",
+   "sabias": "Este chafariz fica em Lisboa. Há chafarizes antigos em muitas terras portuguesas.",
+   "quiz": {
+    "p": "De onde vinha a água dos chafarizes?",
+    "o": [
+     "De nascentes debaixo da terra",
+     "Das nuvens diretamente",
+     "Do mar"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Stas (Flickr) · CC BY 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Chafariz_do_Desterro%2C_2017_%28Stas%2C_flickrid_35304339770%29.jpg"
   }
  },
  "creditos": "Ver CREDITOS.md",
