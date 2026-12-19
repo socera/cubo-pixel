@@ -1,0 +1,984 @@
+{
+ "id": "ciclo-da-agua",
+ "versao": 2,
+ "titulo": "Ciclo da Água",
+ "descricao": "Roda o cubo e segue a viagem da água. Há história, jogos em que respondes com as faces do cubo, jogos de inclinar, experiências e uma missão para fazer em casa.",
+ "cor": "#2f8fd6",
+ "icone": "💧",
+ "notas_peso": "As 6 cenas animadas: cerca de 0,4 MB. As 12 fotos: cerca de 0,43 MB (só se descarregam quando se abre a galeria). Os jogos são só código.",
+ "conjuntos": [
+  {
+   "id": "A",
+   "titulo": "A viagem da água",
+   "modo": "sequencia",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "instrucao": "Roda o cubo pela ordem das setas e descobre a viagem da água. Quando chegares ao fim… volta ao princípio: é um ciclo!",
+   "secao": "Ver e explorar",
+   "icone": "🎲"
+  },
+  {
+   "id": "H",
+   "secao": "Ver e explorar",
+   "icone": "📖",
+   "titulo": "História da Gota Pixel",
+   "modo": "sequencia",
+   "texto": "historia",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "instrucao": "A Gota Pixel conta a sua viagem. Roda o cubo pela ordem das faces e carrega em 🔊 Ouvir."
+  },
+  {
+   "id": "F1",
+   "secao": "Ver e explorar",
+   "icone": "☁️",
+   "titulo": "Nuvens e tempo (fotos)",
+   "modo": "sequencia",
+   "faces": [
+    "foto_cumulo",
+    "foto_estrato",
+    "foto_cirro",
+    "foto_nevoeiro",
+    "foto_orvalho",
+    "foto_geada"
+   ],
+   "instrucao": "Fotos verdadeiras de nuvens, nevoeiro, orvalho e geada. Roda o cubo para ver cada uma."
+  },
+  {
+   "id": "F2",
+   "secao": "Ver e explorar",
+   "icone": "📷",
+   "titulo": "A água à nossa volta (fotos)",
+   "modo": "sequencia",
+   "faces": [
+    "foto_neve",
+    "foto_granizo",
+    "foto_glaciar",
+    "foto_rio",
+    "foto_lago",
+    "foto_fonte"
+   ],
+   "instrucao": "Neve, granizo, um glaciar, o rio Douro, uma lagoa e um chafariz. Roda o cubo para ver cada foto."
+  },
+  {
+   "id": "Q1",
+   "secao": "Jogos: responde com o cubo",
+   "titulo": "Que fase é esta?",
+   "modo": "resposta",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "rondas": 8,
+   "perguntas": [
+    {
+     "p": "O Sol aquece o mar e a água sobe para o ar em forma de vapor.",
+     "c": 0,
+     "e": "É a evaporação: o calor transforma a água em vapor."
+    },
+    {
+     "p": "O vapor arrefece lá em cima e forma gotinhas que fazem as nuvens.",
+     "c": 1,
+     "e": "É a condensação: o vapor arrefece e volta a ser água."
+    },
+    {
+     "p": "As gotinhas das nuvens ficam pesadas e caem.",
+     "c": 2,
+     "e": "É a precipitação: chuva, neve ou granizo."
+    },
+    {
+     "p": "A água corre pelas montanhas e forma ribeiros e rios até ao mar.",
+     "c": 3,
+     "e": "É o escoamento: a água corre à superfície da terra."
+    },
+    {
+     "p": "A água entra no solo e forma águas subterrâneas.",
+     "c": 4,
+     "e": "É a infiltração: a água entra na terra."
+    },
+    {
+     "p": "A água pode ser gelo, água líquida ou vapor.",
+     "c": 5,
+     "e": "São os três estados da água: sólido, líquido e gasoso."
+    },
+    {
+     "p": "Cai neve no alto da serra.",
+     "c": 2,
+     "e": "A neve é uma forma de precipitação."
+    },
+    {
+     "p": "As raízes das plantas bebem água do solo.",
+     "c": 4,
+     "e": "A água infiltrada fica no solo e as raízes bebem-na."
+    },
+    {
+     "p": "A água de um lago diminui num dia de muito calor.",
+     "c": 0,
+     "e": "O calor evapora a água do lago."
+    },
+    {
+     "p": "Um ribeiro leva a água até ao rio.",
+     "c": 3,
+     "e": "É o escoamento: a água corre até aos rios e ao mar."
+    },
+    {
+     "p": "Forma-se uma nuvem escura no céu.",
+     "c": 1,
+     "e": "As nuvens formam-se por condensação."
+    },
+    {
+     "p": "O gelo derrete e fica água líquida.",
+     "c": 5,
+     "e": "A água passou do estado sólido para o líquido."
+    }
+   ],
+   "instrucao": "Lê a frase e roda o cubo até à face da fase certa. Segura-o até o círculo encher."
+  },
+  {
+   "id": "Q2",
+   "secao": "Jogos: responde com o cubo",
+   "titulo": "Detetive do tempo",
+   "icone": "🔎",
+   "modo": "resposta",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "rondas": 8,
+   "perguntas": [
+    {
+     "p": "O espelho da casa de banho ficou embaciado depois do banho.",
+     "c": 1,
+     "e": "O vapor quente do banho arrefeceu no espelho frio: condensação!"
+    },
+    {
+     "p": "A roupa secou no estendal.",
+     "c": 0,
+     "e": "A água da roupa evaporou-se com o sol e o vento."
+    },
+    {
+     "p": "A poça do recreio desapareceu depois de uma tarde de sol.",
+     "c": 0,
+     "e": "A água da poça evaporou-se."
+    },
+    {
+     "p": "Caiu granizo e as pedrinhas saltaram no chão.",
+     "c": 2,
+     "e": "O granizo é precipitação no estado sólido."
+    },
+    {
+     "p": "Um copo com gelo ficou com gotinhas por fora.",
+     "c": 1,
+     "e": "O vapor do ar arrefeceu no copo frio: condensação!"
+    },
+    {
+     "p": "A água da chuva desapareceu no canteiro da escola.",
+     "c": 4,
+     "e": "Entrou na terra: infiltração."
+    },
+    {
+     "p": "Depois da tempestade, o rio levava muita água.",
+     "c": 3,
+     "e": "A chuva correu pela terra até ao rio: escoamento."
+    },
+    {
+     "p": "Fizeste cubos de gelo no congelador.",
+     "c": 5,
+     "e": "A água passou de líquida a sólida: é um estado da água."
+    },
+    {
+     "p": "A sopa a ferver na panela está a diminuir.",
+     "c": 0,
+     "e": "A água da sopa está a evaporar-se."
+    },
+    {
+     "p": "De manhã, a relva estava molhada de orvalho.",
+     "c": 1,
+     "e": "O orvalho forma-se por condensação, quando a noite arrefece."
+    },
+    {
+     "p": "A água da fonte da aldeia vem de debaixo da terra.",
+     "c": 4,
+     "e": "São águas subterrâneas, que entraram no solo por infiltração."
+    },
+    {
+     "p": "Nevou no alto da serra.",
+     "c": 2,
+     "e": "A neve é precipitação."
+    }
+   ],
+   "instrucao": "Coisas que acontecem todos os dias! Descobre que fase do ciclo da água está a acontecer."
+  },
+  {
+   "id": "VF",
+   "secao": "Jogos: responde com o cubo",
+   "titulo": "Verdadeiro ou falso",
+   "icone": "✅",
+   "modo": "resposta",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "validas": [
+    2,
+    3
+   ],
+   "rotulos": {
+    "2": "✅ Verdadeiro",
+    "3": "❌ Falso"
+   },
+   "rondas": 8,
+   "perguntas": [
+    {
+     "p": "As nuvens são feitas de gotinhas de água.",
+     "c": 2,
+     "e": "Verdadeiro! As nuvens são milhões de gotinhas."
+    },
+    {
+     "p": "O Sol faz a água do mar subir para o ar como vapor.",
+     "c": 2,
+     "e": "Verdadeiro! É a evaporação."
+    },
+    {
+     "p": "O vapor de água vê-se bem: é branco como fumo.",
+     "c": 3,
+     "e": "Falso! O vapor é invisível. O «fumo» branco já são gotinhas."
+    },
+    {
+     "p": "O granizo é água no estado sólido.",
+     "c": 2,
+     "e": "Verdadeiro! São pedrinhas de gelo."
+    },
+    {
+     "p": "A água da Terra acaba e depois aparece água nova.",
+     "c": 3,
+     "e": "Falso! A água é sempre a mesma e anda sempre às voltas no ciclo."
+    },
+    {
+     "p": "Os rios correm para o mar.",
+     "c": 2,
+     "e": "Verdadeiro! É o escoamento."
+    },
+    {
+     "p": "As plantas bebem água pelas folhas.",
+     "c": 3,
+     "e": "Falso! Bebem pelas raízes."
+    },
+    {
+     "p": "A água gela a 0 °C.",
+     "c": 2,
+     "e": "Verdadeiro! A 0 °C a água passa a gelo."
+    },
+    {
+     "p": "A água ferve a 50 °C.",
+     "c": 3,
+     "e": "Falso! A água ferve a 100 °C."
+    },
+    {
+     "p": "A neve é uma forma de precipitação.",
+     "c": 2,
+     "e": "Verdadeiro! Chuva, neve e granizo são precipitação."
+    },
+    {
+     "p": "O arco-íris é uma forma de precipitação.",
+     "c": 3,
+     "e": "Falso! O arco-íris é luz do Sol a passar pelas gotas."
+    },
+    {
+     "p": "Há água escondida debaixo da terra.",
+     "c": 2,
+     "e": "Verdadeiro! São as águas subterrâneas."
+    }
+   ],
+   "instrucao": "Face verde = verdadeiro. Face vermelha = falso.",
+   "instrucao_curta": "Mostra a face verde (verdadeiro) ou a vermelha (falso)."
+  },
+  {
+   "id": "OR",
+   "secao": "Jogos: responde com o cubo",
+   "titulo": "Põe a água a viajar",
+   "modo": "ordem",
+   "faces": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "ordem": [
+    0,
+    1,
+    2,
+    "b",
+    0,
+    1,
+    2,
+    "b2",
+    0
+   ],
+   "ramos": [
+    3,
+    4
+   ],
+   "frases": {
+    "0": "A água subiu como vapor! E lá em cima, o que lhe acontece?",
+    "1": "Formou-se uma nuvem! E quando as gotinhas ficam pesadas?",
+    "2": "Choveu! Para onde vai a água que cai na terra?",
+    "3": "A água correu pelos rios até ao mar. E agora, o ciclo recomeça…",
+    "4": "A água entrou no solo e chegou ao mar por baixo da terra. E agora, o ciclo recomeça…"
+   },
+   "pistas": {
+    "0": "o Sol aquece a água do mar.",
+    "1": "lá em cima o ar é frio.",
+    "2": "as gotinhas ficam pesadas e caem.",
+    "3": "a água corre pela terra.",
+    "4": "a água entra no solo."
+   },
+   "instrucao": "Mostra as faces pela ordem do ciclo da água. A gota dá 2 voltas: uma pelos rios e outra por debaixo da terra."
+  },
+  {
+   "id": "T",
+   "secao": "Jogos: inclina o cubo",
+   "titulo": "Termómetro mágico",
+   "modo": "termometro",
+   "instrucao": "Inclina o cubo para cima para aquecer a água e para baixo para a arrefecer.",
+   "missoes": [
+    {
+     "p": "Transforma a água em gelo!",
+     "alvo": "solido",
+     "e": "Gelo! A 0 °C a água fica sólida."
+    },
+    {
+     "p": "Agora derrete o gelo.",
+     "alvo": "liquido",
+     "e": "Água líquida outra vez!"
+    },
+    {
+     "p": "Põe a água a ferver até virar vapor!",
+     "alvo": "gasoso",
+     "e": "Vapor! A 100 °C a água fica gasosa: é a evaporação."
+    },
+    {
+     "p": "Arrefece o vapor até voltar a ser água.",
+     "alvo": "liquido",
+     "e": "O vapor arrefeceu e voltou a ser líquido: é a condensação!"
+    }
+   ]
+  },
+  {
+   "id": "L",
+   "secao": "Jogos: inclina o cubo",
+   "titulo": "Labirinto da gota",
+   "modo": "labirinto",
+   "niveis": [
+    {
+     "t": "Leva a gota da montanha até ao mar!",
+     "mapa": [
+      "################",
+      "#M..#.........g#",
+      "#.#.#.#######..#",
+      "#.#...#.....#.##",
+      "#.#####.###.#..#",
+      "#.....#.#g#.##.#",
+      "#####.#.#.#....#",
+      "#g....#...####.#",
+      "#.#############.",
+      "#.......#.....##",
+      "#######...###.SS",
+      "################"
+     ]
+    },
+    {
+     "t": "Um rio com mais curvas!",
+     "mapa": [
+      "################",
+      "#M#....#.....#g#",
+      "#.#.##.#.###.#.#",
+      "#...#..#.#g#...#",
+      "###.#.##.#.#####",
+      "#g#.#....#.....#",
+      "#.#.######.###.#",
+      "#.#......#...#.#",
+      "#.######.###.#.#",
+      "#......#...#.#.#",
+      "######...#...#SS",
+      "################"
+     ]
+    }
+   ],
+   "instrucao": "Inclina o cubo para a gota rolar pelo rio, da montanha até ao mar."
+  },
+  {
+   "id": "CH",
+   "secao": "Jogos: inclina o cubo",
+   "titulo": "Apanha a chuva",
+   "modo": "chuva",
+   "duracao_s": 40,
+   "instrucao": "Inclina o cubo para a esquerda e para a direita e apanha a chuva, a neve e o granizo no balde."
+  },
+  {
+   "id": "X",
+   "secao": "Fazer e criar",
+   "icone": "🧪",
+   "titulo": "Experiências",
+   "modo": "fichas",
+   "instrucao": "Quatro experiências para fazer na escola ou em casa. No fim, responde à pergunta.",
+   "fichas": [
+    {
+     "id": "saco",
+     "ic": "🛍️",
+     "titulo": "O ciclo da água num saco",
+     "material": [
+      "1 saco de plástico com fecho",
+      "Água (meio copo)",
+      "Corante azul (opcional)",
+      "Fita-cola e marcador"
+     ],
+     "passos": [
+      "Desenha no saco o Sol, uma nuvem e o mar.",
+      "Deita a água no saco e fecha-o muito bem.",
+      "Cola o saco numa janela onde bata o Sol.",
+      "Observa durante 2 ou 3 dias."
+     ],
+     "q": {
+      "p": "O que vais ver na parte de cima do saco?",
+      "o": [
+       "Gotinhas de água",
+       "Areia",
+       "Nada"
+      ],
+      "c": 0,
+      "e": "O Sol evapora a água, o vapor arrefece no plástico (condensação) e as gotas escorrem (precipitação): é o ciclo da água dentro do saco!"
+     }
+    },
+    {
+     "id": "frasco",
+     "ic": "🫙",
+     "titulo": "Uma nuvem num frasco",
+     "adulto": "Esta experiência usa água quente: tem de ser feita por um adulto.",
+     "material": [
+      "1 frasco de vidro",
+      "Água quente (um adulto deita)",
+      "1 prato pequeno com cubos de gelo"
+     ],
+     "passos": [
+      "Um adulto deita água quente no frasco, até à altura de 3 dedos.",
+      "Tapa o frasco com o prato com gelo.",
+      "Espera 1 minuto.",
+      "Observa o que aparece dentro do frasco."
+     ],
+     "q": {
+      "p": "O que aparece dentro do frasco?",
+      "o": [
+       "Uma pequena nuvem",
+       "Fumo de fogo",
+       "Neve"
+      ],
+      "c": 0,
+      "e": "O vapor da água quente sobe, arrefece junto ao gelo e forma gotinhas: é uma nuvem (condensação)!"
+     }
+    },
+    {
+     "id": "copo",
+     "ic": "🥤",
+     "titulo": "O copo que «sua»",
+     "material": [
+      "1 copo",
+      "Cubos de gelo",
+      "Água"
+     ],
+     "passos": [
+      "Enche o copo com gelo e água.",
+      "Espera 5 minutos.",
+      "Passa o dedo por fora do copo."
+     ],
+     "q": {
+      "p": "De onde vêm as gotas por fora do copo?",
+      "o": [
+       "Do vapor do ar, que arrefeceu no copo",
+       "A água atravessou o vidro",
+       "Alguém entornou água"
+      ],
+      "c": 0,
+      "e": "O ar tem vapor de água invisível. Quando toca no copo frio, arrefece e forma gotas: condensação!"
+     }
+    },
+    {
+     "id": "poca",
+     "ic": "☀️",
+     "titulo": "A poça que desaparece",
+     "material": [
+      "Giz",
+      "1 balde de água",
+      "Um dia de sol (e autorização para usar o recreio)"
+     ],
+     "passos": [
+      "Faz uma poça no recreio com o balde de água.",
+      "Contorna a poça com o giz.",
+      "Volta passada 1 hora e contorna-a outra vez.",
+      "Repete até a poça desaparecer."
+     ],
+     "q": {
+      "p": "Para onde foi a água da poça?",
+      "o": [
+       "Evaporou-se para o ar",
+       "Foi para a Lua",
+       "Ficou dentro do giz"
+      ],
+      "c": 0,
+      "e": "O Sol aqueceu a água e ela evaporou-se. Mais tarde vai fazer parte de uma nuvem!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "M",
+   "secao": "Fazer e criar",
+   "icone": "🚿",
+   "titulo": "Missão: poupar água",
+   "modo": "missao",
+   "instrucao": "Faz estes desafios em casa, com a tua família, e marca os que já fizeste. A água é preciosa!",
+   "desafios": [
+    {
+     "id": "dentes",
+     "ic": "🪥",
+     "t": "Fechar a torneira enquanto lavo os dentes",
+     "d": "Só abro para molhar e passar por água."
+    },
+    {
+     "id": "duche",
+     "ic": "🚿",
+     "t": "Tomar um duche curto",
+     "d": "Até 5 minutos. Pede a alguém para contar o tempo!"
+    },
+    {
+     "id": "regar",
+     "ic": "🪴",
+     "t": "Regar as plantas com água aproveitada",
+     "d": "Por exemplo, a água de lavar a fruta."
+    },
+    {
+     "id": "pinga",
+     "ic": "💧",
+     "t": "Procurar torneiras a pingar",
+     "d": "Se encontrares uma, avisa um adulto."
+    },
+    {
+     "id": "contar",
+     "ic": "📝",
+     "t": "Contar quantas vezes usamos água num dia",
+     "d": "Faz a contagem com a tua família."
+    }
+   ]
+  },
+  {
+   "id": "MC",
+   "secao": "Fazer e criar",
+   "icone": "🎨",
+   "titulo": "O meu ciclo da água",
+   "modo": "meuciclo",
+   "fases": [
+    "evaporacao",
+    "condensacao",
+    "precipitacao",
+    "escoamento",
+    "infiltracao",
+    "estados"
+   ],
+   "instrucao": "Escolhe um desenho teu da galeria para cada fase e vê o teu ciclo da água no cubo!"
+  }
+ ],
+ "itens": {
+  "evaporacao": {
+   "nome": "1 · Evaporação",
+   "tipo": "cena",
+   "modelo": "modelos/evaporacao.glb",
+   "animacao": "ciclo",
+   "ordem": 1,
+   "legenda": "O Sol aquece a água dos mares, dos rios e dos lagos. A água transforma-se em vapor e sobe para o ar.",
+   "sabias": "O vapor de água é invisível! O «fumo» que vês a sair de uma panela já são gotinhas a formar-se.",
+   "quiz": {
+    "p": "O que faz a água do mar subir para o ar?",
+    "o": [
+     "O calor do Sol",
+     "O vento frio",
+     "Os peixes"
+    ],
+    "c": 0
+   },
+   "historia": "Olá! Sou a Gota Pixel e vivo no mar. Hoje o Sol aqueceu-me tanto que me transformei em vapor e subi, subi, subi… até ao céu!"
+  },
+  "condensacao": {
+   "nome": "2 · Condensação",
+   "tipo": "cena",
+   "modelo": "modelos/condensacao.glb",
+   "animacao": "ciclo",
+   "ordem": 2,
+   "legenda": "Lá em cima o ar é frio. O vapor arrefece e transforma-se em gotinhas muito pequenas, que se juntam e formam as nuvens.",
+   "sabias": "Quando bafejas para um vidro frio e ele fica embaciado, estás a ver a condensação a acontecer!",
+   "quiz": {
+    "p": "De que são feitas as nuvens?",
+    "o": [
+     "De algodão",
+     "De gotinhas de água",
+     "De fumo"
+    ],
+    "c": 1
+   },
+   "historia": "Cá em cima está muito frio! Arrefeci e voltei a ser uma gotinha. Juntei-me a muitas amigas e, todas juntas, formámos uma nuvem."
+  },
+  "precipitacao": {
+   "nome": "3 · Precipitação",
+   "tipo": "cena",
+   "modelo": "modelos/precipitacao.glb",
+   "animacao": "ciclo",
+   "ordem": 3,
+   "legenda": "As gotinhas das nuvens juntam-se, ficam pesadas e caem. Pode ser chuva, neve ou granizo.",
+   "sabias": "A neve e o granizo também são água, mas no estado sólido!",
+   "quiz": {
+    "p": "Qual destas NÃO é uma forma de precipitação?",
+    "o": [
+     "Chuva",
+     "Neve",
+     "Arco-íris"
+    ],
+    "c": 2
+   },
+   "historia": "Éramos tantas gotinhas na nuvem que ficámos pesadas… e caímos! Eu caí como chuva, mas algumas amigas caíram como neve."
+  },
+  "escoamento": {
+   "nome": "4 · Escoamento",
+   "tipo": "cena",
+   "modelo": "modelos/escoamento.glb",
+   "animacao": "ciclo",
+   "ordem": 4,
+   "legenda": "A água que cai nas montanhas corre pela terra, forma ribeiros e rios e chega ao mar.",
+   "sabias": "Quando a neve das montanhas derrete na primavera, os rios ficam com mais água.",
+   "quiz": {
+    "p": "Para onde corre a água dos rios?",
+    "o": [
+     "Para o mar",
+     "Para as nuvens",
+     "Para o Sol"
+    ],
+    "c": 0
+   },
+   "historia": "Caí numa montanha e escorreguei por um ribeiro. O ribeiro juntou-se a um rio e o rio levou-me de volta ao mar."
+  },
+  "infiltracao": {
+   "nome": "5 · Infiltração",
+   "tipo": "cena",
+   "modelo": "modelos/infiltracao.glb",
+   "animacao": "ciclo",
+   "ordem": 5,
+   "legenda": "Parte da água entra no solo, passa entre a terra e as pedras e forma águas subterrâneas. As plantas bebem esta água pelas raízes.",
+   "sabias": "A água das fontes e dos poços vem das águas subterrâneas!",
+   "quiz": {
+    "p": "Como bebem as plantas a água do solo?",
+    "o": [
+     "Pelas folhas",
+     "Pelas raízes",
+     "Pelas flores"
+    ],
+    "c": 1
+   },
+   "historia": "Algumas amigas minhas entraram na terra, por entre as pedras. Uma delas foi bebida pelas raízes de uma árvore!"
+  },
+  "estados": {
+   "nome": "Os três estados da água",
+   "tipo": "cena",
+   "modelo": "modelos/estados.glb",
+   "animacao": "ciclo",
+   "ordem": 6,
+   "legenda": "A água pode estar sólida (gelo e neve), líquida (a água que bebemos) ou gasosa (o vapor).",
+   "sabias": "A água gela a 0 °C e ferve a 100 °C. E a água da Terra é sempre a mesma: anda sempre a dar voltas neste ciclo!",
+   "quiz": {
+    "p": "Em que estado está o gelo?",
+    "o": [
+     "Sólido",
+     "Líquido",
+     "Gasoso"
+    ],
+    "c": 0
+   },
+   "historia": "Já fui líquida no mar, gasosa no ar e sólida quando caí como neve. E amanhã? Vou começar a viagem outra vez: é um ciclo!"
+  },
+  "foto_cumulo": {
+   "nome": "Cúmulos",
+   "tipo": "foto",
+   "foto": "fotos/cumulo.jpg",
+   "legenda": "Nuvens brancas e fofas, como algodão. Aparecem nos dias de bom tempo.",
+   "sabias": "Os cúmulos podem crescer muito e transformar-se em nuvens de trovoada!",
+   "quiz": {
+    "p": "Como são os cúmulos?",
+    "o": [
+     "Brancos e fofos",
+     "Finos como fios",
+     "Rasteiros, junto ao chão"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Glg · CC BY-SA 2.0 de · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Cumulus_cloud_above_Lechtaler_Alps_at_tannheim%2C_Austria.jpg"
+  },
+  "foto_estrato": {
+   "nome": "Estratos",
+   "tipo": "foto",
+   "foto": "fotos/estrato.jpg",
+   "legenda": "Uma camada de nuvens cinzentas e baixas que tapa o céu todo, como um cobertor.",
+   "sabias": "Quando o estrato toca no chão, chamamos-lhe nevoeiro.",
+   "quiz": {
+    "p": "Como são os estratos?",
+    "o": [
+     "Uma camada cinzenta que tapa o céu",
+     "Nuvens em forma de torre",
+     "Bolas de gelo"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: PiccoloNamek · CC BY-SA 3.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Stratus-Opacus-Uniformis.jpg"
+  },
+  "foto_cirro": {
+   "nome": "Cirros",
+   "tipo": "foto",
+   "foto": "fotos/cirro.jpg",
+   "legenda": "Nuvens muito altas e finas, parecidas com fios ou penas. São feitas de cristais de gelo.",
+   "sabias": "Os cirros estão tão altos que lá em cima faz sempre muito frio.",
+   "quiz": {
+    "p": "De que são feitos os cirros?",
+    "o": [
+     "Cristais de gelo",
+     "Fumo",
+     "Areia"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Ximonic (Simo Räsänen) · CC BY-SA 3.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Cirrus_front_over_Austnesfjorden,_Austvågøya,_Lofoten,_Norway,_2015_April.jpg"
+  },
+  "foto_nevoeiro": {
+   "nome": "Nevoeiro",
+   "tipo": "foto",
+   "foto": "fotos/nevoeiro.jpg",
+   "legenda": "Uma nuvem junto ao chão! São gotinhas de água tão pequenas que ficam a flutuar no ar.",
+   "sabias": "Há muito nevoeiro de manhã, nos vales e perto dos rios, porque o ar está frio e húmido.",
+   "quiz": {
+    "p": "O que é o nevoeiro?",
+    "o": [
+     "Uma nuvem junto ao chão",
+     "Fumo de uma fogueira",
+     "Neve a derreter"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Александр Байдуков · CC BY-SA 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Morning_in_the_valley.jpg"
+  },
+  "foto_orvalho": {
+   "nome": "Orvalho",
+   "tipo": "foto",
+   "foto": "fotos/orvalho.jpg",
+   "legenda": "Gotinhas que aparecem de manhã na relva e nas folhas. O vapor do ar arrefece durante a noite e forma gotas.",
+   "sabias": "O orvalho forma-se por condensação, como as gotas por fora de um copo com gelo.",
+   "quiz": {
+    "p": "Como se forma o orvalho?",
+    "o": [
+     "O vapor do ar arrefece de noite",
+     "Alguém regou a relva",
+     "Choveu dentro da terra"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Massimo Brizzi · CC BY-SA 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Dew_drops_on_blade_of_grass_in_the_morning.jpg"
+  },
+  "foto_geada": {
+   "nome": "Geada",
+   "tipo": "foto",
+   "foto": "fotos/geada.jpg",
+   "legenda": "Nas noites muito frias, o vapor do ar transforma-se logo em gelo e cobre as folhas e a relva de branco.",
+   "sabias": "A geada parece açúcar em pó em cima das plantas!",
+   "quiz": {
+    "p": "Quando se forma a geada?",
+    "o": [
+     "Nas noites muito frias",
+     "Nos dias de muito calor",
+     "Quando há trovoada"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Sally V · CC BY-SA 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Autumn_leaves_with_hoarfrost.jpg"
+  },
+  "foto_neve": {
+   "nome": "Neve",
+   "tipo": "foto",
+   "foto": "fotos/neve.jpg",
+   "legenda": "Flocos de gelo que caem das nuvens quando está muito frio. É precipitação no estado sólido.",
+   "sabias": "Cada floco de neve tem 6 pontas e não há dois iguais!",
+   "quiz": {
+    "p": "A neve é água em que estado?",
+    "o": [
+     "Sólido",
+     "Líquido",
+     "Gasoso"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Jakub Hałun · CC BY 4.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Snow-covered_trees_on_the_summit_of_Obidowiec_in_the_Gorce_Mountains%2C_20260103_1202_6765.jpg"
+  },
+  "foto_granizo": {
+   "nome": "Granizo",
+   "tipo": "foto",
+   "foto": "fotos/granizo.jpg",
+   "legenda": "Pedrinhas de gelo que caem das nuvens de trovoada. Também é precipitação.",
+   "sabias": "Dentro das nuvens de trovoada, as gotas sobem e descem e vão ganhando camadas de gelo.",
+   "quiz": {
+    "p": "O que é o granizo?",
+    "o": [
+     "Pedrinhas de gelo",
+     "Pedras da montanha",
+     "Gotas de chuva quentes"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Nerdybeng (Wikipedia em inglês) · domínio público · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg"
+  },
+  "foto_glaciar": {
+   "nome": "Glaciar",
+   "tipo": "foto",
+   "foto": "fotos/glaciar.jpg",
+   "legenda": "Um enorme rio de gelo que desce muito devagar pela montanha. Guarda muita água doce.",
+   "sabias": "Este é o glaciar de Aletsch, na Suíça. É o maior dos Alpes!",
+   "quiz": {
+    "p": "O que guarda um glaciar?",
+    "o": [
+     "Muita água doce em gelo",
+     "Água salgada do mar",
+     "Vapor de água"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Jo Simon (Flickr) · CC BY 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Aletschgletscher_mit_Pinus_cembra1.jpg"
+  },
+  "foto_rio": {
+   "nome": "Rio Douro",
+   "tipo": "foto",
+   "foto": "fotos/rio.jpg",
+   "legenda": "Os rios levam a água das montanhas até ao mar. O rio Douro atravessa Portugal e chega ao mar no Porto.",
+   "sabias": "O rio Douro nasce em Espanha e tem quase 900 km!",
+   "quiz": {
+    "p": "Para onde levam os rios a água?",
+    "o": [
+     "Até ao mar",
+     "Até às nuvens",
+     "Para dentro dos vulcões"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Turismo En Portugal (Flickr) · CC BY 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vila_Nova_de_Foz_Coa_rio_Douro_%2814282784962%29.jpg"
+  },
+  "foto_lago": {
+   "nome": "Lagoa Comprida",
+   "tipo": "foto",
+   "foto": "fotos/lago.jpg",
+   "legenda": "Uma lagoa na Serra da Estrela, a montanha mais alta de Portugal continental. A água fica guardada entre as montanhas.",
+   "sabias": "No inverno, a água desta lagoa pode ficar gelada!",
+   "quiz": {
+    "p": "Onde fica a Lagoa Comprida?",
+    "o": [
+     "Na Serra da Estrela",
+     "No meio do mar",
+     "No Sol"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Paulo Valdivieso (Flickr) · CC BY-SA 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Lagoa_Comprida%2C_Serra_da_Estrela_%285547857331%29.jpg"
+  },
+  "foto_fonte": {
+   "nome": "Chafariz",
+   "tipo": "foto",
+   "foto": "fotos/fonte.jpg",
+   "legenda": "Antigamente as pessoas iam buscar água aos chafarizes. A água vinha de nascentes, debaixo da terra.",
+   "sabias": "Este chafariz fica em Lisboa. Há chafarizes antigos em muitas terras portuguesas.",
+   "quiz": {
+    "p": "De onde vinha a água dos chafarizes?",
+    "o": [
+     "De nascentes debaixo da terra",
+     "Das nuvens diretamente",
+     "Do mar"
+    ],
+    "c": 0
+   },
+   "credito": "Foto: Stas (Flickr) · CC BY 2.0 · Wikimedia Commons",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Chafariz_do_Desterro%2C_2017_%28Stas%2C_flickrid_35304339770%29.jpg"
+  }
+ },
+ "creditos": "Ver CREDITOS.md",
+ "medalha": {
+  "nome": "Guardião da Água",
+  "icone": "💧",
+  "cor": "#5fb0e0"
+ },
+ "imprimir": "imprimir/cubo-ciclo-da-agua.pdf",
+ "imprimir_txt": "Imprimir o cubo do Ciclo da Água (com o nome das fases nas faces)",
+ "missoes": [
+  {
+   "id": "desafios",
+   "t": "quiz",
+   "n": 6,
+   "texto": "Acerta em 6 desafios ❓ (nas cenas ou nas fotos)"
+  },
+  {
+   "id": "jogos",
+   "t": "jogos",
+   "n": 2,
+   "texto": "Acaba 2 jogos diferentes"
+  },
+  {
+   "id": "experiencia",
+   "t": "fichas",
+   "n": 1,
+   "conj": "X",
+   "texto": "Faz 1 experiência 🧪"
+  },
+  {
+   "id": "casa",
+   "t": "casa",
+   "n": 5,
+   "conj": "M",
+   "texto": "Completa a missão «Poupar água» em casa 🚿"
+  }
+ ]
+}
