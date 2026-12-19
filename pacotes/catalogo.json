@@ -18,9 +18,10 @@
   {
    "id": "ciclo-da-agua",
    "titulo": "Ciclo da Água",
-   "descricao": "Roda o cubo e segue a viagem da água: do mar para as nuvens, das nuvens para a terra e de volta ao mar.",
+   "descricao": "A viagem da água, a história da Gota Pixel, fotos, jogos com o cubo, experiências e uma missão para fazer em casa.",
    "cor": "#2f8fd6",
-   "icone": "💧"
+   "icone": "💧",
+   "manifesto": "manifest-v2.json"
   },
   {
    "id": "reciclagem",
